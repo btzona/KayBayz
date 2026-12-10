@@ -1,0 +1,39 @@
+KayBayDaily 🦤🦜🕊️ archive export (built Dec 9, 2026, ~7:30 PM Arizona time)
+
+Source: Gmail (bryantimmins@gmail.com), searched with subject:KayBayDaily in:anywhere (71 hits),
+cross-checked with in:sent to:bandorifan4@gmail.com. The messages were read only. Nothing was sent, changed or deleted.
+
+Counts
+- 71 editions in total, covering Sep 24 to Dec 9, 2026 (edition dates are taken from the subject line).
+  - 70 were sent from Gmail to bandorifan4@gmail.com.
+  - 1 is a local artifact: 2026-10-03 (/workspace/kaybay-digest-2026-10-03/digest.html). That send was lost, so it is
+    probably not in Kayla's inbox. It is marked source "local_artifact_unsent".
+- No sample or test editions sent to Bryan were found. Every KayBayDaily message went to bandorifan4@gmail.com.
+- Kayla's reply "Re: KayBayDaily … Thu Oct 1" (1a0fa432cdde32c9) was skipped because it is a reply, not a digest.
+- There was never more than one edition per date, so no files needed the -2 suffix.
+
+Missing days (no edition found in Gmail or local files)
+- Oct 4, 5, 6, 7 and 8, 2026: the routine was paused after the Oct 3 lost send.
+- Oct 29, 2026: the run was interrupted.
+  The other local files in /workspace/kbd/ all match dates that are already in Gmail, so they were not used.
+
+Notes
+- The Nov 25 edition (1a2103eba165c629) has the TRASH label in Gmail. It was exported anyway and left alone in Gmail.
+- The subject dates and the sent times (about 5 PM Pacific) agree. Sent-at times are stored in both UTC and Pacific.
+- emails/*.html contain the exact HTML part as Gmail returned it. One thing to know: early editions (Sep 24 to Oct 2 and a few
+  later) contain Gmail's google.com/url?q= redirect wrappers. The digest JSON gives the unwrapped URL in "url" and keeps the
+  wrapped one in "original_url".
+
+Parse problems (digests/*.json)
+- The email template changed often (about 20 layouts), so sections and items were found by heuristics. The text is never
+  rewritten. Any snippet that did not fit cleanly appears in the summary as-is.
+- Some items have no headline that can be told apart from the body text. In those, headline is null and the whole
+  text is in "summary": 2026-09-29 (4), 10-01 (1), 10-02 (2), 10-03 (2), 11-06 (2), 11-07 (4), 12-08 (2).
+  In Nov 7 the headline is the first words of the summary (for example "A cozy waiting-room note While we wait…").
+- Preview captions (the quoted post text under an X or YouTube card) are attached to the link as "preview_text" when they
+  could be matched to it. Otherwise they stay at the end of the summary. In a few cases a preview caption shows up as its own item.
+- Some section "heading" values hold a tagline (for example "🖤 UNDERTALE · Tomorrow in Newark!"). The franchise field is normalized.
+- Links whose anchor is an image have has_preview_image=true and an empty label.
+- index.json lead_headlines lists the first item of each section, falling back to the start of the summary when there is no headline.
+
+Tools: tools/parse.py and tools/build.py (rebuild with: python3 tools/build.py). The raw Gmail JSON is in raw/.

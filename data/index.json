@@ -1,0 +1,1568 @@
+{
+  "generated_at": "2026-12-09T19:09:53.235439-07:00",
+  "count": 71,
+  "editions": [
+    {
+      "date": "2026-09-24",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Thu Sep 24, 2026",
+      "gmail_message_id": "1a0d5da0f32059ba",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-09-24.html",
+      "digest_file": "digests/2026-09-24.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "UNDERTALE Museum lottery results land September 30",
+        "Still cozy in the Chapter 6 waiting room",
+        "Hold it — Dual Destinies is coming to VR in 2027!",
+        "Persona Super Live returns in 2027!"
+      ]
+    },
+    {
+      "date": "2026-09-25",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Fri Sep 25, 2026",
+      "gmail_message_id": "1a0db0340f353b92",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-09-25.html",
+      "digest_file": "digests/2026-09-25.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "UNDERTALE × Final Fantasy merch is up for pre-order",
+        "Still cozy in the Chapter 6 waiting room",
+        "More Dual Destinies VR sparkles rolling in",
+        "Atlus clarifies: Aika isn’t a new Social Link"
+      ]
+    },
+    {
+      "date": "2026-09-26",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sat Sep 26, 2026",
+      "gmail_message_id": "1a0e02583f91b168",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-09-26.html",
+      "digest_file": "digests/2026-09-26.json",
+      "sections": [
+        "Undertale",
+        "Persona",
+        "Ace Attorney",
+        "Deltarune"
+      ],
+      "item_count": 8,
+      "lead_headlines": [
+        "London symphony night!",
+        "Aika clarified + Super Live returns",
+        "VR debut still buzzing",
+        "Waiting room"
+      ]
+    },
+    {
+      "date": "2026-09-27",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sun Sep 27, 2026",
+      "gmail_message_id": "1a0e55017caa3760",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-09-27.html",
+      "digest_file": "digests/2026-09-27.json",
+      "sections": [
+        "Undertale",
+        "Ace Attorney",
+        "Persona",
+        "Deltarune"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "Symphony keeps rolling!",
+        "Capcom Cafe + VR wishlist",
+        "Live Tour glow + Super Live 2027",
+        "Waiting room"
+      ]
+    },
+    {
+      "date": "2026-09-28",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Monday Sep 28, 2026",
+      "gmail_message_id": "1a0ea7d7775cd8c3",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-09-28.html",
+      "digest_file": "digests/2026-09-28.json",
+      "sections": [
+        "Ace Attorney",
+        "Persona",
+        "Deltarune",
+        "Undertale"
+      ],
+      "item_count": 7,
+      "lead_headlines": [
+        "Dual Destinies steps into VR for 2027",
+        "Phantom Thieves drop into Fortnite",
+        "Toby’s summer note: Chapter 6 aimed at 2027",
+        "UNDERTALE × SQUARE ENIX tees still waving hello"
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Tuesday Sep 29, 2026",
+      "gmail_message_id": "1a0ef9ab0321ef72",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-09-29.html",
+      "digest_file": "digests/2026-09-29.json",
+      "sections": [
+        "Ace Attorney",
+        "Persona",
+        "Undertale",
+        "Deltarune"
+      ],
+      "item_count": 11,
+      "lead_headlines": [
+        "burgundy & cream · courtroom vibes…",
+        "midnight blue & gold · all-out party mode…",
+        "black & gold · determination merch…",
+        "pink & cyan · waiting-room edition…"
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Wed Sep 30, 2026",
+      "gmail_message_id": "1a0f4c3a3c94f070",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-09-30.html",
+      "digest_file": "digests/2026-09-30.json",
+      "sections": [
+        "Ace Attorney",
+        "Persona",
+        "Undertale",
+        "Deltarune"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "OBJECTION!! …in VR",
+        "Persona 4 Revival Broadcast — Episode 2",
+        "UNDERTALE × FINAL FANTASY merch",
+        "Waiting room: Chapter 6 eyes 2027"
+      ]
+    },
+    {
+      "date": "2026-10-01",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Thu Oct 1, 2026",
+      "gmail_message_id": "1a0f9eaa511fd47a",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-01.html",
+      "digest_file": "digests/2026-10-01.json",
+      "sections": [
+        "Persona",
+        "Ace Attorney",
+        "Undertale",
+        "Deltarune"
+      ],
+      "item_count": 7,
+      "lead_headlines": [
+        "Round1 USA collab is LIVE today",
+        "25th anniversary art + Trilogy hits 5 million",
+        "UNDERTALE × FINAL FANTASY goods",
+        "▶ YouTube preview — Chapter 5 Launch Trailer…"
+      ]
+    },
+    {
+      "date": "2026-10-02",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Fri Oct 2, 2026",
+      "gmail_message_id": "1a0ff0eb8156051c",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-02.html",
+      "digest_file": "digests/2026-10-02.json",
+      "sections": [
+        "Deltarune",
+        "Ace Attorney",
+        "Persona",
+        "Undertale"
+      ],
+      "item_count": 9,
+      "lead_headlines": [
+        "▶ YouTube — It’s TV Time! (Piano Collections, Vol. 2)…",
+        "▶ YouTube — Dual Destinies VR announcement trailer…",
+        "P5X: Reach for the Moon final chapter is live",
+        "Quiet headlines — merch still moving"
+      ]
+    },
+    {
+      "date": "2026-10-03",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sat Oct 3, 2026",
+      "gmail_message_id": null,
+      "source": "local_artifact_unsent",
+      "sample": false,
+      "email_file": "emails/2026-10-03.html",
+      "digest_file": "digests/2026-10-03.json",
+      "sections": [
+        "Ace Attorney",
+        "Persona",
+        "Deltarune",
+        "Undertale"
+      ],
+      "item_count": 10,
+      "lead_headlines": [
+        "▶ YouTube — Dual Destinies VR announcement trailer…",
+        "Round1 USA Wave 1 is live nationwide",
+        "▶ YouTube — It’s TV Time! (Piano Collections, Vol. 2)…",
+        "Quiet headlines — vinyl & collab watch"
+      ]
+    },
+    {
+      "date": "2026-10-09",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Fri Oct 9, 2026",
+      "gmail_message_id": "1a1231a0d9932ad7",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-09.html",
+      "digest_file": "digests/2026-10-09.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 7,
+      "lead_headlines": [
+        "🛁 11th anniversary \"True Lavatory\" merch is up for preorder",
+        "🎹 Deltarune Piano Collections, Vol. 2 arrives Oct. 30",
+        "📱 Five Ace Attorney games join Capcom's mobile Autumn Sale",
+        "🎊 PERSONA Memoria opens in Tokyo today"
+      ]
+    },
+    {
+      "date": "2026-10-10",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Saturday, Oct 10, 2026",
+      "gmail_message_id": "1a1283b93be7e340",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-10.html",
+      "digest_file": "digests/2026-10-10.json",
+      "sections": [
+        "Persona",
+        "Ace Attorney",
+        "Deltarune",
+        "Undertale"
+      ],
+      "item_count": 6,
+      "lead_headlines": [
+        "🏎️ Aigis is coming to Sonic Racing: CrossWorlds",
+        "🎂 The series turns 25 this Monday, Oct. 12!",
+        "🛋️ Waiting room: piano music in 20 days",
+        "🛁 Quiet day in the Underground"
+      ]
+    },
+    {
+      "date": "2026-10-11",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sunday, Oct 11, 2026",
+      "gmail_message_id": "1a12d618d9730fc6",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-11.html",
+      "digest_file": "digests/2026-10-11.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "🎂 Happy 35th birthday, Toby Fox!",
+        "📦 Fan project: Deltarune-style chests in Minecraft",
+        "🎉 25 years tomorrow (it's already Oct. 12 in Japan!)",
+        "🏡 New \"Welcome to Inaba\" trailer for Persona 4 Revival"
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Mon Oct 12, 2026",
+      "gmail_message_id": "1a1328e935a7f8de",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-12.html",
+      "digest_file": "digests/2026-10-12.json",
+      "sections": [
+        "Ace Attorney",
+        "Persona",
+        "Deltarune",
+        "Undertale"
+      ],
+      "item_count": 6,
+      "lead_headlines": [
+        "🎉 25 years of Ace Attorney — today!",
+        "☀️ “Welcome to Inaba” trailer is out",
+        "⏳ Waiting room: Chapter 6 aimed for 2027",
+        "🛁 Quiet day · True Lavatory merch still open"
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Tue Oct 13, 2026",
+      "gmail_message_id": "1a137af02c56f2c3",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-13.html",
+      "digest_file": "digests/2026-10-13.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 7,
+      "lead_headlines": [
+        "🛋️ Waiting room: a quiet day in the Underground",
+        "🎹 17 days until Piano Collections, Vol. 2",
+        "🧸 NEW: \"Chibi Capcom\" plushies of Phoenix & Edgeworth",
+        "⚡ Persona 4 Revival shows off its All-Out Attack finishes"
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Wed Oct 14, 2026",
+      "gmail_message_id": "1a13cd928804586c",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-14.html",
+      "digest_file": "digests/2026-10-14.json",
+      "sections": [
+        "Persona",
+        "Ace Attorney",
+        "Undertale",
+        "Deltarune"
+      ],
+      "item_count": 6,
+      "lead_headlines": [
+        "Mitsuru joins P5X tomorrow!",
+        "Cozy courtroom merch",
+        "The Symphony keeps touring",
+        "Waiting room + piano on the way"
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Thu Oct 15, 2026",
+      "gmail_message_id": "1a14200c755aa3fc",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-15.html",
+      "digest_file": "digests/2026-10-15.json",
+      "sections": [
+        "Persona",
+        "Undertale",
+        "Ace Attorney",
+        "Deltarune"
+      ],
+      "item_count": 7,
+      "lead_headlines": [
+        "❄️ Mitsuru Kirijo is here in P5X — live today!",
+        "🎻 The Determination Symphony lands in Manila this weekend",
+        "🫵 Objection! Nendoroid Phoenix preorders are closing soon",
+        "🎹 Waiting room, with sheet music"
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Fri Oct 16, 2026",
+      "gmail_message_id": "1a147229eca2d07e",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-16.html",
+      "digest_file": "digests/2026-10-16.json",
+      "sections": [
+        "Persona",
+        "Ace Attorney",
+        "Undertale",
+        "Deltarune"
+      ],
+      "item_count": 8,
+      "lead_headlines": [
+        "🎤 Rise on the mic: “True Story -Revival-”",
+        "☕ A 25th-birthday café party in Japan",
+        "🎻 Manila’s symphony weekend is here",
+        "🎹 Waiting room: the piano countdown"
+      ]
+    },
+    {
+      "date": "2026-10-17",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sat Oct 17, 2026",
+      "gmail_message_id": "1a14c47d84c77032",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-17.html",
+      "digest_file": "digests/2026-10-17.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 6,
+      "lead_headlines": [
+        "Manila sings along!",
+        "cozy waiting room",
+        "Happy birthday, Justice for All!",
+        "Say hi to the Investigation Team"
+      ]
+    },
+    {
+      "date": "2026-10-18",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sunday, Oct 18, 2026",
+      "gmail_message_id": "1a1516e38c9884dc",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-18.html",
+      "digest_file": "digests/2026-10-18.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 6,
+      "lead_headlines": [
+        "Manila's Determination Symphony weekend is a wrap",
+        "fans brought the Dark World to the concert",
+        "Happy 24th birthday, Justice for All!",
+        "a cozy rewatch and dates to remember this week"
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Mon Oct 19, 2026",
+      "gmail_message_id": "1a1569b9373848c8",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-19.html",
+      "digest_file": "digests/2026-10-19.json",
+      "sections": [
+        "Undertale",
+        "Persona",
+        "Ace Attorney",
+        "Deltarune"
+      ],
+      "item_count": 8,
+      "lead_headlines": [
+        "🎻 Houston gives the symphony a standing ovation",
+        "🪑 Tiny Phantom Thieves, patiently waiting",
+        "💰 Six cases of courtroom fun, half off",
+        "🎹 Waiting room: piano books, 8 and 11 days out"
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Tue Oct 20, 2026",
+      "gmail_message_id": "1a15bbbb88fe74e6",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-20.html",
+      "digest_file": "digests/2026-10-20.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "Richmond, you're up tomorrow!",
+        "plush preorders & a piano countdown",
+        "sale last call & something to look forward to",
+        "30th anniversary shop & Funko day tomorrow"
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Wed Oct 21, 2026",
+      "gmail_message_id": "1a160e8a56e96568",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-21.html",
+      "digest_file": "digests/2026-10-21.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "The Symphony Plays Richmond Tonight",
+        "Waiting Room, Piano Edition 🎹",
+        "Last Call on the Autumn Sale + VR Trailer",
+        "The Rainy Day Meat Lover's Bowl Challenge"
+      ]
+    },
+    {
+      "date": "2026-10-22",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Thu Oct 22, 2026",
+      "gmail_message_id": "1a1660b075e082a0",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-22.html",
+      "digest_file": "digests/2026-10-22.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "the symphony rolls into the Carolinas",
+        "piano books are almost here",
+        "fresh Fangamer pin and a cafe collab",
+        "P4 Revival Funko Pops are official"
+      ]
+    },
+    {
+      "date": "2026-10-23",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Fri Oct 23, 2026",
+      "gmail_message_id": "1a16b30500246ed1",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-23.html",
+      "digest_file": "digests/2026-10-23.json",
+      "sections": [
+        "Persona",
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney"
+      ],
+      "item_count": 6,
+      "lead_headlines": [
+        "welcome to the Velvet Room!",
+        "Charlotte tonight, Durham tomorrow",
+        "piano week is almost here",
+        "a quiet day in court"
+      ]
+    },
+    {
+      "date": "2026-10-24",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sat Oct 24, 2026",
+      "gmail_message_id": "1a1705b5fb5a3114",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-24.html",
+      "digest_file": "digests/2026-10-24.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "Durham tonight, Spain next winter",
+        "piano books in 3 days",
+        "sales and a VR courtroom",
+        "Phantom Thieves crossover + a fan quiz"
+      ]
+    },
+    {
+      "date": "2026-10-25",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sun Oct 25, 2026",
+      "gmail_message_id": "1a175829e003d9a0",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-25.html",
+      "digest_file": "digests/2026-10-25.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 8,
+      "lead_headlines": [
+        "A glowing new Determination Symphony review + the next stops",
+        "Waiting room (with a countdown!) 🎹",
+        "A quiet day in court",
+        "New Persona 4 Revival hype clip from ATLUS West 🔥"
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Mon Oct 26, 2026",
+      "gmail_message_id": "1a17aa1f8e5b3d34",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-26.html",
+      "digest_file": "digests/2026-10-26.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 7,
+      "lead_headlines": [
+        "Manila memories & DC this Sunday!",
+        "Piano books out TOMORROW! 🎹",
+        "Waiting room + a courtroom on stage",
+        "A new 30th-anniversary art reveal!"
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Tue Oct 27, 2026",
+      "gmail_message_id": "1a17fccd9ff3da7e",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-27.html",
+      "digest_file": "digests/2026-10-27.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "The Symphony Keeps Touring",
+        "New Fangamer Plush + Piano Books Out Today",
+        "Fangamer's 25th Anniversary Collection!",
+        "P4 Revival Soundtrack Preorders + Youtooz Figures"
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Wed Oct 28, 2026",
+      "gmail_message_id": "1a184f0231f7b851",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-28.html",
+      "digest_file": "digests/2026-10-28.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "the orchestra keeps touring",
+        "Fangamer Japan's spooky-season drop 🎃",
+        "25th anniversary goodies + a Steam sale",
+        "cozy hoodies, demos, and a collab tomorrow"
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Fri Oct 30, 2026",
+      "gmail_message_id": "1a18f3b49f984d5a",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-30.html",
+      "digest_file": "digests/2026-10-30.json",
+      "sections": [
+        "Deltarune",
+        "Undertale",
+        "Persona",
+        "Ace Attorney"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "Piano Collections, Vol. 2 is out today!",
+        "The Determination Symphony reaches DC this Sunday",
+        "30th anniversary Ichiban Kuji fully revealed",
+        "Waiting-room note"
+      ]
+    },
+    {
+      "date": "2026-10-31",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sat Oct 31, 2026",
+      "gmail_message_id": "1a19464eb087c4ca",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-10-31.html",
+      "digest_file": "digests/2026-10-31.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "The Symphony Reaches DC Tomorrow",
+        "Happy 8th Birthday + Piano Collections Vol. 2",
+        "Quiet Courtroom Today",
+        "Halloween Art, a Quiz & Big Numbers"
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sun Nov 1, 2026",
+      "gmail_message_id": "1a199be67a7c3548",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-01.html",
+      "digest_file": "digests/2026-11-01.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "The Symphony is in DC today!",
+        "cozy waiting room 🩵",
+        "quiet court, happy fans",
+        "new 30th-anniversary art"
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Mon Nov 2, 2026",
+      "gmail_message_id": "1a19eebb1ae6f65b",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-02.html",
+      "digest_file": "digests/2026-11-02.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 6,
+      "lead_headlines": [
+        "🎻 The Asian tour's grand finale is happening right now in Kaohsiung, Taiwan!",
+        "☕ Waiting-room note: a calm day in the Dark World",
+        "☕ Capcom Cafe's 25th-anniversary menu adds a \"Simon Blackquill Black Latte\"",
+        "🎢 Persona heroes go to an amusement park: Fuji-Q Highland chibi art revealed"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Tue Nov 3, 2026",
+      "gmail_message_id": "1a1a40d9e413a3bd",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-03.html",
+      "digest_file": "digests/2026-11-03.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "New holiday ornaments are here!",
+        "A brand-new Deltarune ornament!",
+        "Preorders are open",
+        "Persona 4 Revival team talks remake."
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Wed Nov 4, 2026",
+      "gmail_message_id": "1a1a932e32172c3e",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-04.html",
+      "digest_file": "digests/2026-11-04.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "Symphony in Newark this Saturday",
+        "Vinyl art by ADE",
+        "Café charms and a 25th sukajan",
+        "\"True Story -Revival-\" in English"
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Thu Nov 5, 2026",
+      "gmail_message_id": "1a1ae5be801b42e4",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-05.html",
+      "digest_file": "digests/2026-11-05.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "Determination Symphony: Australian tour premiere!",
+        "Waiting-room note (honest quiet day)",
+        "Capcom Cafe spotlight: velvet pouch",
+        "Designer Gekkoukan Varsity Jacket — preorder now"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Fri Nov 6, 2026",
+      "gmail_message_id": "1a1b384672e7e42c",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-06.html",
+      "digest_file": "digests/2026-11-06.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "UNDERTALE: The Determination Symphony",
+        "Quiet on the chapter front today — Toby’s still aiming Chapter 6 for 2027 . Meanwhile the holiday me…",
+        "Capcom Cafe’s Ace Attorney 25th collab spotlight today : adorable sealing-stamp style stickers (¥880…",
+        "Today!"
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "subject": "KayBayDaily 🦤🦜🕊 — Sat Nov 7, 2026",
+      "gmail_message_id": "1a1b8a911c4d0ec4",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-07.html",
+      "digest_file": "digests/2026-11-07.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "It's concert day in Newark! UNDERTALE: The Determination Symphony is at NJPAC's Prudential Hall toda…",
+        "A cozy waiting-room note While we wait, there is a lovely way to revisit the music: DELTARUNE Piano …",
+        "A courtroom story heads to the Tokyo stage ANIMAX's reading play Gyakuten Saiban Re:1 (Ace Attorney …",
+        "Super Live lottery still open — and Day 3 has two shows The official site lays out four performances…"
+      ]
+    },
+    {
+      "date": "2026-11-08",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sun Nov 8, 2026",
+      "gmail_message_id": "1a1bdca622556b02",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-08.html",
+      "digest_file": "digests/2026-11-08.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "The Determination Symphony had a two-city Saturday",
+        "cozy waiting-room note",
+        "Capcom Cafe's 25th menu is still open",
+        "new \"Revival TV\" clip + P4 Revival tops 2 million wishlists"
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Mon Nov 9, 2026",
+      "gmail_message_id": "1a1c2f5aa867c783",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-09.html",
+      "digest_file": "digests/2026-11-09.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "Symphony weekend, Mesa next!",
+        "The coziest Ralsei yet",
+        "Objection on a keychain!",
+        "Meet Aika from Aiya"
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Tue Nov 10, 2026",
+      "gmail_message_id": "1a1c81abe52f05bf",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-10.html",
+      "digest_file": "digests/2026-11-10.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 7,
+      "lead_headlines": [
+        "🎻 The Determination Symphony’s last 2026 week is here",
+        "🎹 Waiting-room note: Piano Collections Vol. 2 gets a glowing review",
+        "🍔 New 25th anniversary collab café announced!",
+        "🎧 Persona 4 Revival’s team on its music"
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Wed Nov 11, 2026",
+      "gmail_message_id": "1a1cd448403c4fe2",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-11.html",
+      "digest_file": "digests/2026-11-11.json",
+      "sections": [
+        "Deltarune",
+        "Undertale",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 6,
+      "lead_headlines": [
+        "Pick the Chapter 6 Sneak Peek!",
+        "Symphony Weekend Ahead",
+        "A Tiny Badger Buddy",
+        "Find 10 Teddies!"
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Thu Nov 12, 2026",
+      "gmail_message_id": "1a1d26331546128f",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-12.html",
+      "digest_file": "digests/2026-11-12.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "The Symphony's Final 2026 Weekend",
+        "The Votes Are In: Queen Wins!",
+        "HOLD IT! Pocket-Sized Sale",
+        "Behind the Scenes of P4 Revival"
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Fri Nov 13, 2026",
+      "gmail_message_id": "1a1d78b2b266f1e0",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-13.html",
+      "digest_file": "digests/2026-11-13.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "Symphony Saturday in Mesa!",
+        "Fangamer's Black Friday Lineup Is Out!",
+        "Sweaters Incoming & Stage Tickets Today",
+        "Play P4 Revival at TwitchCon"
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Saturday, Nov 14, 2026",
+      "gmail_message_id": "1a1dcc4df7148c84",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-14.html",
+      "digest_file": "digests/2026-11-14.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 6,
+      "lead_headlines": [
+        "Symphony Night in Mesa!",
+        "Waiting Room + Holiday Merch Countdown",
+        "Reading-Play Tickets & Goodies",
+        "Autumn Art & Demo Day"
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sunday, Nov 15, 2026",
+      "gmail_message_id": "1a1e1e551b942a09",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-15.html",
+      "digest_file": "digests/2026-11-15.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 6,
+      "lead_headlines": [
+        "Mesa's Symphony Afterglow",
+        "Waiting Room (10 Days to the Fangamer Drop!)",
+        "Restocks & Courtroom Nail Kits",
+        "A Birthday & Demo Day in Tokyo"
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Mon Nov 16, 2026",
+      "gmail_message_id": "1a1e70fa66b5c2e7",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-16.html",
+      "digest_file": "digests/2026-11-16.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "🎻 Determination Symphony gets a standing ovation in Newcastle",
+        "🛋️ Waiting room: Queen's scene is still coming, and Nov 25 merch details are out",
+        "🧥 Cozy college-Phoenix sweaters arrive at Fangamer this Wednesday",
+        "🎨 A new 30th anniversary drawing of the Persona 4 hero"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Tue Nov 17, 2026",
+      "gmail_message_id": "1a1ec2fd7fe32eed",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-17.html",
+      "digest_file": "digests/2026-11-17.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "The UNDERTALE Art Book is back in stock!",
+        "Waiting-room note 💗🩵",
+        "OBJECTION! Merch drops tomorrow! ⚖️",
+        "Steal the spotlight, Phantom Thief! 🎭"
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Wednesday, Nov 18, 2026",
+      "gmail_message_id": "1a1f1599d2888762",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-18.html",
+      "digest_file": "digests/2026-11-18.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "Waiting-room note ❤️",
+        "Waiting-room note 💗🩵",
+        "EUREKA! Chibi plushies! 🧸⚖️",
+        "30 years of style 👕🎭"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Thu Nov 19, 2026",
+      "gmail_message_id": "1a1f67eefc921d3a",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-19.html",
+      "digest_file": "digests/2026-11-19.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "Melbourne, round two! 🎻",
+        "waiting room 🛋️",
+        "Feenie's sweater is out! 🧶",
+        "Joker joins the 30th gallery 🖼️"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Fri Nov 20, 2026",
+      "gmail_message_id": "1a1fba5f5fa59054",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-20.html",
+      "digest_file": "digests/2026-11-20.json",
+      "sections": [
+        "Deltarune",
+        "Undertale",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "Toby's Autumn mini-newsletter is here!",
+        "Symphony in Melbourne + holiday sparkle",
+        "Waiting-room recess",
+        "Free anime marathon incoming!"
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sat Nov 21, 2026",
+      "gmail_message_id": "1a200ce88e5d1505",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-21.html",
+      "digest_file": "digests/2026-11-21.json",
+      "sections": [
+        "Deltarune",
+        "Undertale",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 6,
+      "lead_headlines": [
+        "🌙 Toby's Fall newsletter is here: Chapter 6 is playable start to finish!",
+        "🎻 Melbourne sang along and Sydney is next",
+        "🛍️ Courtroom deals and a busy week ahead",
+        "🎭 “Persona 6 is not the end”: shorter waits ahead?"
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sun Nov 22, 2026",
+      "gmail_message_id": "1a205f1fd9793af4",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-22.html",
+      "digest_file": "digests/2026-11-22.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "🎻 Ottawa sang along last night, and Sydney is next",
+        "🎨 Newsletter afterglow: the fandom is drawing up a storm",
+        "🛍️ Objection! …to full price: Black Friday courtroom deals",
+        "🔥 “I am thou, thou art I”: a fiery Persona 5 Royal clip"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Mon Nov 23, 2026",
+      "gmail_message_id": "1a20b154ada18cf7",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-23.html",
+      "digest_file": "digests/2026-11-23.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 6,
+      "lead_headlines": [
+        "🎻 Symphony week: Sydney Friday, and a Spain reminder",
+        "🛋️ Waiting room: two days until the big Fangamer drop",
+        "📌 New Black Friday pins from Fangamer",
+        "🏆 Tatsuya Suou is Persona Champion 2026!"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Tue Nov 24, 2026",
+      "gmail_message_id": "1a2103eba165c629",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-24.html",
+      "digest_file": "digests/2026-11-24.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 8,
+      "lead_headlines": [
+        "🧶 Sweater day is TOMORROW + Sydney symphony Friday",
+        "🛋️ Waiting room: one more sleep until the Fangamer drop!",
+        "🎭 Re:1 live reading play opens Thursday in Tokyo",
+        "🏫 P4 Revival: classmates + a free bonus pack"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Wed Nov 25, 2026",
+      "gmail_message_id": "1a21563eb4592ca0",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-25.html",
+      "digest_file": "digests/2026-11-25.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 7,
+      "lead_headlines": [
+        "🧶 The Ruins knit sweater is HERE!",
+        "🎁 The holiday drop is live: plushes, cardigans & the Mr. Tenna Ita Bag",
+        "🎭 Re:1 reading play opens TOMORROW in Tokyo",
+        "🧸 New Persona Nendoroids are coming Dec 3!"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Thursday Nov 26, 2026",
+      "gmail_message_id": "1a21a8c9ef8fa644",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-26.html",
+      "digest_file": "digests/2026-11-26.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 9,
+      "lead_headlines": [
+        "🎻 The Determination Symphony hits Sydney tomorrow",
+        "🛍️ Fangamer's Deltarune Black Friday collection is live",
+        "🎭 The Re:1 reading play opens tonight in Tokyo",
+        "🦃 “It's chowtime”: Happy Thanksgiving from the P4 Revival team"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Friday Nov 27, 2026",
+      "gmail_message_id": "1a21fb369a825def",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-27.html",
+      "digest_file": "digests/2026-11-27.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 10,
+      "lead_headlines": [
+        "🎻 Sydney's Determination Symphony: proposals & cosplay!",
+        "⏳ Waiting-room note (plus a safety tip!)",
+        "🎭 Brand-new: “Ace Attorney Re:2” reading play announced!",
+        "🖤 SHOP ATLUS Black Friday: buy 2, get 1 free"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sat Nov 28, 2026",
+      "gmail_message_id": "1a224d4d10932778",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-28.html",
+      "digest_file": "digests/2026-11-28.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "Sydney sang along!",
+        "waiting-room note",
+        "the stage show opens… and a sequel!",
+        "30th-anniversary lottery prizes and a quiz weekend"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sun Nov 29, 2026",
+      "gmail_message_id": "1a229fabef720c92",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-29.html",
+      "digest_file": "digests/2026-11-29.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 9,
+      "lead_headlines": [
+        "🎻 Sydney symphony afterglow — Brisbane is next!",
+        "⏳ Waiting room: where Chapter 6 stands",
+        "🎟️ Prosecutor lottery returns + new Senzaki art merch",
+        "🎬 Persona Q2 turns 8 + Teddie demo day"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Mon Nov 30, 2026",
+      "gmail_message_id": "1a22f294a4a129cb",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-11-30.html",
+      "digest_file": "digests/2026-11-30.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 7,
+      "lead_headlines": [
+        "🎮 Temmie made a brand-new free game: Of The World!",
+        "🛋️ Waiting room: Chapter 6 is on track for 2027",
+        "☕ 25th Anniversary Café opens Wednesday in Tokyo!",
+        "🧸 New Persona Nendoroids get revealed Thursday"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Tue Dec 1, 2026",
+      "gmail_message_id": "1a2344d5107d63e5",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-12-01.html",
+      "digest_file": "digests/2026-12-01.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 9,
+      "lead_headlines": [
+        "🎻 Undertale orchestra CDs go on general sale Dec 23 (Japan)",
+        "💗 Waiting room: Chapter 6 is on track for 2027",
+        "☕ The 25th Anniversary Café opens today in Tokyo!",
+        "🌟 Persona 6 is “progressing smoothly”"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Wed Dec 2, 2026",
+      "gmail_message_id": "1a2396eb3880b5cf",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-12-02.html",
+      "digest_file": "digests/2026-12-02.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "A giant Undertale concert is coming to Ryogoku Kokugikan!",
+        "Waiting room + a plush close-up.",
+        "The 25th-anniversary café is open!",
+        "Persona 4 Revival's English cast for the school Social Links is here!"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Thursday Dec 3, 2026",
+      "gmail_message_id": "1a23e96440334a1f",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-12-03.html",
+      "digest_file": "digests/2026-12-03.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "Brisbane takes a bow + pins with personality",
+        "PC Gamer is excited too",
+        "café life in Tokyo",
+        "a Nendoroid parade + P4 Revival goes AR"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Fri Dec 4, 2026",
+      "gmail_message_id": "1a243bba0077d7d9",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-12-04.html",
+      "digest_file": "digests/2026-12-04.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 5,
+      "lead_headlines": [
+        "Determination says “see you in 2027”!",
+        "TV Time in the waiting room!",
+        "Café goods go nationwide (in Japan)!",
+        "A theme park collab opens today!"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Saturday, Dec 5, 2026",
+      "gmail_message_id": "1a248e1a5582a110",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-12-05.html",
+      "digest_file": "digests/2026-12-05.json",
+      "sections": [
+        "Persona",
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney"
+      ],
+      "item_count": 12,
+      "lead_headlines": [
+        "4 million strong ✨",
+        "waiting room, determination intact",
+        "an advent calendar shout-out 🩵",
+        "cozy courtroom couture"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Sun Dec 6, 2026",
+      "gmail_message_id": "1a24e0a5d10f6fb9",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-12-06.html",
+      "digest_file": "digests/2026-12-06.json",
+      "sections": [
+        "Persona",
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney"
+      ],
+      "item_count": 13,
+      "lead_headlines": [
+        "Big Interview Day",
+        "Encore Watch",
+        "Waiting Room",
+        "Quiet in Court"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Mon Dec 7, 2026",
+      "gmail_message_id": "1a25333c51020467",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-12-07.html",
+      "digest_file": "digests/2026-12-07.json",
+      "sections": [
+        "Persona",
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney"
+      ],
+      "item_count": 9,
+      "lead_headlines": [
+        "a big week ahead!",
+        "waiting room (with a reminder!)",
+        "waiting room",
+        "on stage in 2027!"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Tue Dec 8, 2026",
+      "gmail_message_id": "1a25854d0a99e789",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-12-08.html",
+      "digest_file": "digests/2026-12-08.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 4,
+      "lead_headlines": [
+        "Undertale on a Nintendo 3DS?!",
+        "A quiet day in the Dark World. 🌙 Chapters 6 and 7 are still in development, and Toby Fox has shared …",
+        "Quiet today. ⚖️ The latest is Capcom's earlier announcement of a VR remake of Dual Destinies , plann…",
+        "The Game Awards will host a Persona 30th anniversary orchestra performance on Thursday, Dec 10"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "subject": "KayBayDaily 🦤🦜🕊️ — Wed Dec 9, 2026",
+      "gmail_message_id": "1a25d7ba264184f6",
+      "source": "gmail_sent",
+      "sample": false,
+      "email_file": "emails/2026-12-09.html",
+      "digest_file": "digests/2026-12-09.json",
+      "sections": [
+        "Undertale",
+        "Deltarune",
+        "Ace Attorney",
+        "Persona"
+      ],
+      "item_count": 7,
+      "lead_headlines": [
+        "Fan-made 3DS port (unofficial)",
+        "Waiting-room note",
+        "25th Anniversary Café, Tokyo & Osaka",
+        "P1 & P2 remakes “under internal review”"
+      ]
+    }
+  ]
+}

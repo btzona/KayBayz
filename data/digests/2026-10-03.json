@@ -1,0 +1,165 @@
+{
+  "date": "2026-10-03",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Sat Oct 3, 2026",
+  "gmail_message_id": null,
+  "gmail_thread_id": null,
+  "sent_at_utc": null,
+  "sent_at_pacific": null,
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "local_artifact_unsent",
+  "title": "KayBayDaily",
+  "dateline": "Sat Oct 3, 2026 · Spoiler-free fan digest",
+  "intro": "ACE ATTORNEY PERSONA DELTARUNE UNDERTALE FOOTER Happy Saturday! Ace Attorney’s 25th birthday is nine days out, Persona’s Round1 party is rolling nationwide, Deltarune piano vibes are queued for Oct 30, and Undertale merch is in vinyl season. 💛",
+  "sections": [
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ Ace Attorney · Nine days to 25!",
+      "items": [
+        {
+          "headline": null,
+          "summary": "▶ YouTube — Dual Destinies VR announcement trailer",
+          "links": []
+        },
+        {
+          "headline": "Countdown: series turns 25 on October 12",
+          "summary": "Capcom’s celebration art by Kazuya Nuri & Takuro Fuse is out, and Ace Attorney Trilogy has passed 5 million sold worldwide. Mark the calendar — nine days to go!",
+          "links": [
+            {
+              "label": "Anniversary post →",
+              "url": "https://bsky.app/profile/aceattorney.capcomusa.com/post/3mvwsniy42s2g"
+            },
+            {
+              "label": "Official X →",
+              "url": "https://x.com/aceattorneygame"
+            }
+          ]
+        },
+        {
+          "headline": "Dual Destinies VR coming 2027",
+          "summary": "AMATA Games (licensed by Capcom) announced Phoenix Wright: Ace Attorney – Dual Destinies VR for Meta Quest and Meta VR Glasses in 2027 . First Ace Attorney title in VR — shout “OBJECTION!” with voice controls, point at evidence with hand tracking, and investigate scenes in 3D. English + several other languages confirmed. Price TBA.",
+          "links": [
+            {
+              "label": "Watch trailer →",
+              "url": "https://www.youtube.com/watch?v=-674m8jJ0Ac"
+            },
+            {
+              "label": "Teaser site →",
+              "url": "https://ace-attorney-vr.amata.co.jp/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🎭 Persona · Round1 + Phantom X",
+      "items": [
+        {
+          "headline": "Round1 USA Wave 1 is live nationwide",
+          "summary": "Persona’s 30th-anniversary collab with Round1 kicked off Oct 1 and is still going. Wave 1 covers club cards, coasters, keychains, playmats, towels, special menu drinks, and crane-game prizes — availability varies by location. Wave 2 starts Nov 5, 2026 .",
+          "links": [
+            {
+              "label": "Round1 collab →",
+              "url": "https://www.round1usa.com/collab/persona"
+            },
+            {
+              "label": "Siliconera →",
+              "url": "https://www.siliconera.com/persona-30th-anniversary-round1-arcade-event-starts/"
+            }
+          ]
+        },
+        {
+          "headline": "Last day of Kotone’s daily gift window",
+          "summary": "Persona 5: The Phantom X is rolling Kotone Shiomi voice messages on official X with celebratory in-game gifts Oct 1–4 (claim by Oct 18 ). Today’s Oct 3 gift is Curry with Rice ×2 + Venus Bottle ×3 — grab it from in-game Mail.",
+          "links": [
+            {
+              "label": "Official X (P5X West) →",
+              "url": "https://www.x.com/P5XOfficialWest"
+            },
+            {
+              "label": "Gift details →",
+              "url": "https://persona5x.com/news/details/001379knnihqvq.html"
+            }
+          ]
+        },
+        {
+          "headline": "Opera GX × P5X: pick a ★4 (no gacha pull)",
+          "summary": "A limited Opera GX Rewards promo lets eligible players claim a ★4 Phantom Idol Select Ticket and choose from 12 characters. Runs while supplies last or until Dec 15, 2026 (codes redeem through Dec 31).",
+          "links": [
+            {
+              "label": "Claim hub →",
+              "url": "https://www.opera.com/gx/persona5x"
+            },
+            {
+              "label": "Opera newsroom →",
+              "url": "https://press.opera.com/2026/10/01/opera-gx-persona5/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "🌙 Deltarune · Piano countdown",
+      "items": [
+        {
+          "headline": null,
+          "summary": "▶ YouTube — It’s TV Time! (Piano Collections, Vol. 2)",
+          "links": []
+        },
+        {
+          "headline": "Piano Collections, Vol. 2 — streaming Oct 30",
+          "summary": "Materia Collective’s DELTARUNE Piano Collections, Vol. 2 hits streaming platforms October 30, 2026 . Arranger/performer Trevor Alan Gomes shared the official piano video for “It’s TV Time!” — arrangements lean on Chapters 3 & 4 (with a few Chapter 1 & 2 gems), recorded on a Yamaha C7 at Ocean Way Nashville. Ongoing: Toby’s summer newsletter still aims Chapter 6 for 2027 as its own drop. Newsletter →",
+          "links": [
+            {
+              "label": "Watch on YouTube →",
+              "url": "https://www.youtube.com/watch?v=44Dh4Vb8Wtk"
+            },
+            {
+              "label": "GoNintendo →",
+              "url": "https://gonintendo.com/contents/65659-materia-collective-releasing-deltarune-piano-collections-vol-2-on-oct-30th-2026"
+            },
+            {
+              "label": "Newsletter →",
+              "url": "https://toby.fangamer.com/newsletters/summer26/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Undertale",
+      "heading": "💀 Undertale · Vinyl season",
+      "items": [
+        {
+          "headline": "Quiet headlines — vinyl & collab watch",
+          "summary": "No brand-new Undertale announcement in the last day or two. Still worth watching: Fangamer’s Echoes Beneath piano-arrangement vinyl (Yoko Shimomura / Square Enix) is in its October 2026 ship window — currently sold out with restock notify. Square Enix’s UNDERTALE × FINAL FANTASY goods remain on pre-order for Jan 2027 shipping.",
+          "links": [
+            {
+              "label": "",
+              "url": "https://www.fangamer.com/products/undertale-shimomura-vinyl",
+              "has_preview_image": true,
+              "image": "https://cdn.essential-japan.com/wp-content/uploads/2026/09/UNDERTALE-x-FINAL-FANTASY-collaboration-Main.webp"
+            },
+            {
+              "label": "FF collab details →",
+              "url": "https://essential-japan.com/news/square-enix-opens-pre-orders-for-final-fantasys-new-undertale-collab-collection/",
+              "preview_text": "That’s the scoop for today. Stay cozy, stay curious, and we’ll be back tomorrow. ✨"
+            }
+          ]
+        },
+        {
+          "headline": "KayBayDaily 🦤🦜🕊️",
+          "summary": "Spoiler-free digest covering Undertale, Deltarune, Ace Attorney & Persona. Sent with care for Bryan’s daughter · Not merely spoiler-light — fully spoiler-free.",
+          "links": []
+        }
+      ]
+    }
+  ],
+  "footer": [],
+  "parse_notes": [
+    "Not found in Gmail: the Oct 3 send was lost. This is the locally built draft HTML, likely never delivered.",
+    "2 item(s) had no separately marked headline; headline is null and full text is in summary."
+  ]
+}

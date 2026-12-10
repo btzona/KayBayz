@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-06",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Fri Nov 6, 2026",
+  "gmail_message_id": "1a1b384672e7e42c",
+  "gmail_thread_id": "1a1b384672e7e42c",
+  "sent_at_utc": "2026-11-07T00:59:21Z",
+  "sent_at_pacific": "2026-11-06T16:59:21-08:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Friday, November 6, 2026 · Spoiler-free fan digest",
+  "intro": "Header Intro UNDERTALE DELTARUNE ACE ATTORNEY PERSONA Footer Happy Friday! ✨ A concert countdown for tomorrow, fresh Capcom Cafe stickers, and a big Persona live update — all spoiler-free for you.",
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "🖤 UNDERTALE · Tomorrow in Newark!",
+      "items": [
+        {
+          "headline": "UNDERTALE: The Determination Symphony",
+          "summary": "hits NJPAC’s Prudential Hall tomorrow, Saturday Nov 7 — shows at 3:00 PM and 8:00 PM . NJPAC still lists both as Available. Expect a 25-piece orchestra, beloved soundtrack arrangements, and gameplay visuals on the big screen. Cosplay welcome! Australia’s tour opened with Melbourne last night (Nov 5). More AU dates still ahead: Melbourne Nov 20 · Sydney Nov 27 · Brisbane Dec 3. NJPAC tickets & info → Tour site → · Australia dates →",
+          "links": [
+            {
+              "label": "NJPAC tickets & info →",
+              "url": "https://www.njpac.org/event/undertale-the-determination-symphony/"
+            },
+            {
+              "label": "Tour site →",
+              "url": "https://www.undertalesymphony.com/"
+            },
+            {
+              "label": "Australia dates →",
+              "url": "https://www.tegdainty.com/tour/undertale/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "🩷 DELTARUNE · Waiting-room vibes",
+      "items": [
+        {
+          "headline": null,
+          "summary": "Quiet on the chapter front today — Toby’s still aiming Chapter 6 for 2027 . Meanwhile the holiday merch shelf is cozy: Fangamer’s ornaments (US free shipping through Nov 30) include DELTARUNE favorites like Pipis and The Original Starwalker, plus UNDERTALE’s Delta Rune and Annoying Dog. Home for the Holidays is popular enough that Fangamer is taking restock alerts. ADE’s DELTARUNE vinyl art (and poster set) is still available too. Fangamer ornaments → DELTARUNE shop (vinyl & more) →",
+          "links": [
+            {
+              "label": "Fangamer ornaments →",
+              "url": "https://www.fangamer.com/collections/ornaments"
+            },
+            {
+              "label": "DELTARUNE shop (vinyl & more) →",
+              "url": "https://www.fangamer.com/collections/deltarune"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ ACE ATTORNEY · Sealing-stamp stickers!",
+      "items": [
+        {
+          "headline": null,
+          "summary": "Capcom Cafe’s Ace Attorney 25th collab spotlight today : adorable sealing-stamp style stickers (¥880) with original collab art. The cafe runs through Nov 26 (Ikebukuro) and Nov 27 (Umeda) — last-chance energy for menus and goods. Fangamer’s AA 25th Anniversary Collection stays open too: sukajan jacket on preorder, Psyche-Lock necklace, Proto Badger plush, anniversary poster, and more. X · Capcom Cafe stickers → Fangamer Ace Attorney collection →",
+          "links": [
+            {
+              "label": "X · Capcom Cafe stickers →",
+              "url": "https://x.com/Capcom_Cafe/status/2118538885961580549"
+            },
+            {
+              "label": "Fangamer Ace Attorney collection →",
+              "url": "https://www.fangamer.com/collections/ace-attorney"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🌙 PERSONA · Super Live 2027 details + lottery OPEN",
+      "items": [
+        {
+          "headline": "Today!",
+          "summary": "Atlus / SEGA shared full details for PERSONA SUPER LIVE 2027 — The Wishes of Everyone’s Souls (March 19–21, 2027 at Yokohama BUNTAI). It’s the Persona 30th Anniversary grand finale, with Persona 4 Revival making its first live-concert appearance, memorial days for earlier games, singers, band, and the largest dancer lineup yet. ⚡ Fastest ticket lottery is open now through Nov 15, 11:59 PM JST via Ticket Pia. Also from today’s Sega Sammy earnings: Persona 4 Revival has topped 2 million wishlists — about 6× what Persona 3 Reload had at the same pre-release point. P4R still aims for Feb 18, 2027 (Switch 2 May 20). Official Super Live site → Persona Central details → 2M wishlist coverage → YouTube · True Story -Revival- (EN lyric video) → That’s the roundup! Stay cozy, stay determined, and have a wonderful weekend. 💛 Spoiler-free, always. — KayBayDaily 🦤🦜🕊️",
+          "links": [
+            {
+              "label": "Official Super Live site →",
+              "url": "https://www.jvcmusic.co.jp/psl2027/"
+            },
+            {
+              "label": "Persona Central details →",
+              "url": "https://personacentral.com/psl-2027-information/"
+            },
+            {
+              "label": "2M wishlist coverage →",
+              "url": "https://en.gamespark.jp/article/2026/11/06/2034.html"
+            },
+            {
+              "label": "YouTube · True Story -Revival- (EN lyric video) →",
+              "url": "https://www.youtube.com/watch?v=G96LTj64G8s"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [],
+  "parse_notes": [
+    "2 item(s) had no separately marked headline; headline is null and full text is in summary."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "date": "2026-10-21",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Wed Oct 21, 2026",
+  "gmail_message_id": "1a160e8a56e96568",
+  "gmail_thread_id": "1a160e8a56e96568",
+  "sent_at_utc": "2026-10-22T00:00:21Z",
+  "sent_at_pacific": "2026-10-21T17:00:21-07:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily",
+  "dateline": "Wednesday, October 21, 2026 · your spoiler-free fan news",
+  "intro": "Hi friend! 💛 Tonight the symphony plays Richmond, Atlus served up a giant rainy-day rice bowl, and Capcom's autumn sale is down to its last hours. Here's the scoop:",
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "❤️ Undertale: The Symphony Plays Richmond Tonight",
+      "items": [
+        {
+          "headline": "The Symphony Plays Richmond Tonight",
+          "summary": "The Undertale Determination Symphony tour lands in Richmond tonight (Oct 21) , and fans are already posting their concert outfits (Sans and Alphys cosplay sightings!). The tour keeps rolling, too. The Victoria Theatre just posted its Friday, November 13 show: \"your favourite songs, iconic characters, battles & more\" brought to life by a live orchestra. Over in the Philippines, Manila concertgoers are still showing off their freebie and trade hauls, and the local community just opened a brand-new Undertale PH fan server. 🦋",
+          "links": [
+            {
+              "label": "View on X: Nov 13 show",
+              "url": "https://x.com/VicTheatre/status/2112967151556722856"
+            },
+            {
+              "label": "Fan freebie haul on X",
+              "url": "https://x.com/ynhngru2/status/2112825246680277477"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "💙 Deltarune: Waiting Room, Piano Edition 🎹",
+      "items": [
+        {
+          "headline": "Waiting Room, Piano Edition 🎹",
+          "summary": "No big Deltarune news today, so here's where things stand. Chapters 1–5 are out now, and Toby Fox's summer newsletter says he believes Chapter 6 can come out in 2027 . The countdown to new sheet music is almost over: the Japanese piano books arrive Oct 27 and Piano Collections Vol. 2 on Oct 30 . That's less than two weeks! The fan forums are buzzing with polls like \"When did you become a Deltarune fan?\" 💗",
+          "links": [
+            {
+              "label": "Toby's newsletter (careful: the Ch. 5 art link inside has spoilers)",
+              "url": "https://toby.fangamer.com/newsletters/summer26/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ Ace Attorney: Last Call on the Autumn Sale + VR Trailer",
+      "items": [
+        {
+          "headline": "Last Call on the Autumn Sale + VR Trailer",
+          "summary": "▶ Tap to watch the Dual Destinies VR trailer on YouTube Today's your last chance for the Capcom Autumn Sale . In Japan, the mobile and PlayStation deals end tonight, with Steam following early tomorrow, and the Ace Attorney Trilogy on phones is about 71% off. Check your own store for local prices before it ends! Fans visiting the 25th-anniversary Capcom Cafe in Umeda (Osaka) say \"everywhere you look is Ace Attorney,\" and even the background music is from the games. ✨ Something to look forward to: Dual Destinies VR for Meta Quest is coming in 2027, and you'll be able to shout OBJECTION! out loud.",
+          "links": [
+            {
+              "label": "Watch the VR trailer",
+              "url": "https://www.youtube.com/watch?v=-674m8jJ0Ac"
+            },
+            {
+              "label": "Capcom Cafe photos on X",
+              "url": "https://x.com/1rachel_2jack/status/2112802660126745055"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🌧️ Persona: The Rainy Day Meat Lover's Bowl Challenge",
+      "items": [
+        {
+          "headline": "The Rainy Day Meat Lover's Bowl Challenge",
+          "summary": "Official ATLUS West posted a new Persona 4 Revival clip: \"Think you have what it takes? Take on the Rainy Day Special Meat Lover's Bowl!\" 🍜 It's the famously gigantic rice bowl you can try to finish in Inaba. They also posted a catchy little \"leveling up our smarts 🎶\" video, and SEGA shared a new video of fans reacting after trying the P4 Revival demo at gamescom. Reminders: P4 Revival comes out Feb 18, 2027 (Switch 2 on May 20, 2027), and the P4 Revival Funko Pop orders were set to open this morning. And for Atlus fans, Metaphor: ReFantazio comes to Switch 2 on Nov 12 with a free demo out now.",
+          "links": [
+            {
+              "label": "View the bowl clip on X",
+              "url": "https://x.com/Atlus_West/status/2112954617868812309"
+            },
+            {
+              "label": "\"Leveling up our smarts\" on X",
+              "url": "https://x.com/Atlus_West/status/2112646399783288836"
+            },
+            {
+              "label": "Player reactions",
+              "url": "https://gonintendo.com/contents/66354-persona-4-revival-player-reactions-video"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [
+    "Stay determined, and see you tomorrow! 💛 KayBayDaily 🦤🦜🕊️ 100% spoiler-free fan news, made with love."
+  ],
+  "parse_notes": []
+}

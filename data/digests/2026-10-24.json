@@ -1,0 +1,114 @@
+{
+  "date": "2026-10-24",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Sat Oct 24, 2026",
+  "gmail_message_id": "1a1705b5fb5a3114",
+  "gmail_thread_id": "1a1705b5fb5a3114",
+  "sent_at_utc": "2026-10-24T23:59:58Z",
+  "sent_at_pacific": "2026-10-24T16:59:58-07:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Saturday, October 24, 2026 · your cozy fan-news roundup",
+  "intro": "Happy Saturday! 🎉 Tonight the Undertale orchestra plays its last Carolinas show, Deltarune piano books land in Japan in just three days, and the Phantom Thieves are about to crash a whole other game. Let's dive in!",
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "💛 Undertale: Durham tonight, Spain next winter",
+      "items": [
+        {
+          "headline": "Durham tonight, Spain next winter",
+          "summary": "The Determination Symphony World Tour played Charlotte's Ovens Auditorium last night, and tonight (Oct 24) it wraps up this stretch in Durham . Fans have been posting happy clips of singing along in the audience. 🎻 Looking further ahead, the tour has dates in Spain : Barcelona on Feb 16, 2027 (already sold out!) and Madrid on Feb 17 and 18. The show uses a live orchestra with game footage on a big screen above the stage.",
+          "links": [
+            {
+              "label": "View the Charlotte show post on X ➜",
+              "url": "https://x.com/TheBOplex/status/2113628514838552627"
+            },
+            {
+              "label": "View the Spain dates post on X ➜",
+              "url": "https://x.com/teleaudiencias/status/2114107162200822223"
+            },
+            {
+              "label": "Spain tour info (Live Nation) ➜",
+              "url": "https://www.livenation.es/noticias/undertale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "🎹 Deltarune: piano books in 3 days",
+      "items": [
+        {
+          "headline": "piano books in 3 days",
+          "summary": "The official Japanese Deltarune Chapter 1 and Chapter 2 piano score books come out on Tuesday, Oct 27 . Chapter 1 has 40 songs and Chapter 2 has 47, both at an intermediate level, and each includes a special interview with Toby Fox about making the music. 🎶 If you'd like to play the newer songs, Fangamer also carries a Chapters 3+4 Piano Score Book . And Toby has said he hopes Chapter 6 arrives sometime in 2027, so the waiting room is still open (with snacks).",
+          "links": [
+            {
+              "label": "Piano book details (Nintendo DREAM) ➜",
+              "url": "https://www.ndw.jp/deltarune-goods-261016/"
+            },
+            {
+              "label": "Chapters 3+4 Piano Score Book at Fangamer ➜",
+              "url": "https://www.fangamer.com/products/deltarune-piano-chapter-3-score"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ Ace Attorney: sales and a VR courtroom",
+      "items": [
+        {
+          "headline": "sales and a VR courtroom",
+          "summary": "A quiet-ish day in court. Japan's Nintendo eShop just added big Ace Attorney discounts (the Phoenix Wright Trilogy is down to ¥990, and Ghost Trick is 67% off) through Nov 12. The deals only work on Japanese accounts, but they're a sign of how busy the 25th anniversary has been. Meanwhile, the 25th-anniversary Capcom Cafe collab keeps running in Tokyo and Osaka until late November, and if you haven't seen it yet, the Dual Destinies VR trailer (coming to Meta Quest in 2027) lets you shout OBJECTION! face to face. ☝️",
+          "links": [
+            {
+              "label": "▶ Watch the Dual Destinies VR trailer on YouTube",
+              "url": "https://www.youtube.com/watch?v=-674m8jJ0Ac"
+            },
+            {
+              "label": "Japan eShop sale details ➜",
+              "url": "https://nihonwire.vercel.app/news/nintendos-japan-eshop-sale-expands-ace-attorney-alien-isolat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🎭 Persona: Phantom Thieves crossover + a fan quiz",
+      "items": [
+        {
+          "headline": "Phantom Thieves crossover + a fan quiz",
+          "summary": "",
+          "links": []
+        },
+        {
+          "headline": "Persona 5 Royal x The Seven Deadly Sins: Grand Cross",
+          "summary": "starts Oct 29 ! Four Phantom Thieves join the mobile game, revealed one per day starting with Joker, plus special boss battles and Persona-style battle effects and music. 🃏 For the 30th anniversary, Atlus Japan is also running a 50-question Persona Quiz from Oct 31 to Nov 1 (Japan time), and you can take it as many times as you like. Persona 4 Revival also gets in-store demo events across Japan from Nov 14 to Dec 13, and Teddie will stop by to say hi at two of them. 🐻 ATLUS West today: \"Turn-based combat for your feed 💥\"",
+          "links": [
+            {
+              "label": "View the Grand Cross collab post on X ➜",
+              "url": "https://x.com/Persona_Central/status/2113515119875699200"
+            },
+            {
+              "label": "View the Persona Quiz post on X ➜",
+              "url": "https://x.com/Persona_Central/status/2113443025963606457"
+            },
+            {
+              "label": "View the ATLUS West clip on X ➜",
+              "url": "https://x.com/Atlus_West/status/2114054315979530603"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [
+    "💌 Made with love by KayBayDaily 🦤🦜🕊️",
+    "Always 100% spoiler-free. See you tomorrow!"
+  ],
+  "parse_notes": []
+}

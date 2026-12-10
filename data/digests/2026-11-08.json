@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-08",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Sun Nov 8, 2026",
+  "gmail_message_id": "1a1bdca622556b02",
+  "gmail_thread_id": "1a1bdca622556b02",
+  "sent_at_utc": "2026-11-09T00:51:59Z",
+  "sent_at_pacific": "2026-11-08T16:51:59-08:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Sunday, November 8, 2026 · your cozy, spoiler-free fan news",
+  "intro": "Happy Sunday! 🌙 The Determination Symphony had a big double-city Saturday, Persona dropped a fresh Revival TV clip, and Capcom Cafe's Ace Attorney menu is still serving up treats. Here's the scoop!",
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "❤️ Undertale: The Determination Symphony had a two-city Saturday",
+      "items": [
+        {
+          "headline": "The Determination Symphony had a two-city Saturday",
+          "summary": "Yesterday (Nov 7) the 25-piece orchestra tour played two shows each in Orlando (Walt Disney Theater) and Newark (NJPAC), and fans on X are glowing about it, with lots of happy photos and \"filled me with determination\" posts. 🎻✨ Next US stop is Mesa, Arizona on Sat, Nov 14 (3pm matinee and 8pm), and the tour keeps going through February 2027.",
+          "links": [
+            {
+              "label": "View a fan's Orlando photos on X",
+              "url": "https://x.com/PapyrusLover___/status/2119288580338307563"
+            },
+            {
+              "label": "Mesa show info",
+              "url": "https://www.mesaartscenter.com/show-details/undertale-the-determination-symphony"
+            },
+            {
+              "label": "Orlando preview",
+              "url": "https://wespeakmedia2.com/undertale-the-determination-symphony-brings-toby-foxs-score-to-the-walt-disney-theater-on-november-7/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "💙 Deltarune: cozy waiting-room note",
+      "items": [
+        {
+          "headline": "cozy waiting-room note",
+          "summary": "No new announcements this weekend. Toby's last newsletter says Chapter 6 is aimed for 2027 and will release on its own. Meanwhile, the Fangamer holiday ornaments are a fun pick: the Home for the Holidays ornament is still in stock on the US store, and fan news accounts spotted some cute Japan-only Deltarune goods too (an Annoying Dog cone plus Lancer and Spamton keychains). 🎄",
+          "links": [
+            {
+              "label": "Fangamer Deltarune shop",
+              "url": "https://www.fangamer.com/collections/deltarune"
+            },
+            {
+              "label": "Toby's newsletter",
+              "url": "https://toby.fangamer.com/newsletters/summer26/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ Ace Attorney: Capcom Cafe's 25th menu is still open",
+      "items": [
+        {
+          "headline": "Capcom Cafe's 25th menu is still open",
+          "summary": "A quiet weekend for big news, so here's a tasty corner of the 25th anniversary: Capcom Cafe in Tokyo and Osaka is serving character dishes like Maya's purple sweet potato parfait (with a secret dash of white miso in the cream!), a Phoenix & Edgeworth \"rival\" meat pie plate, and Klavier's cranberry grape drink. 🍠🥧 Drinks come with a random coaster. Ikebukuro runs through Nov 26 and Umeda through Nov 27 . Also coming up: general tickets for the Tokyo reading play open Nov 14 .",
+          "links": [
+            {
+              "label": "View Capcom Cafe's post on X",
+              "url": "https://x.com/i/status/2118538885961580549"
+            },
+            {
+              "label": "Full menu & goods (Japanese)",
+              "url": "https://www.capcom.co.jp/amusement/brands/capcomcafe-ikebukuro/topics/3080/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🌟 Persona: new \"Revival TV\" clip + P4 Revival tops 2 million wishlists",
+      "items": [
+        {
+          "headline": "new \"Revival TV\" clip + P4 Revival tops 2 million wishlists",
+          "summary": "Just today, the official Persona account posted clip #6 (\"Baton Touch\") from the Persona 4 Revival TV stream, a short, fun highlight video. ▶️ Plus, Sega's latest report says Persona 4 Revival has passed 2 million wishlists , and the series sold about 1.19 million copies from July to September. 📺💛",
+          "links": [
+            {
+              "label": "Watch the clip on X",
+              "url": "https://x.com/i/status/2119580730221322291"
+            },
+            {
+              "label": "Persona Central sales story",
+              "url": "https://personacentral.com/sales-q2-2026/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [
+    "Made with love by KayBayDaily 🦤🦜🕊️ 100% spoiler-free, always. Stay determined! ✨"
+  ],
+  "parse_notes": []
+}

@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-21",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Sat Nov 21, 2026",
+  "gmail_message_id": "1a200ce88e5d1505",
+  "gmail_thread_id": "1a200ce88e5d1505",
+  "sent_at_utc": "2026-11-22T01:11:05Z",
+  "sent_at_pacific": "2026-11-21T17:11:05-08:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Saturday, November 21, 2026 · Your cozy fan-news roundup",
+  "intro": "Happy Saturday! 🌟 Big news today: Toby's Fall newsletter finally arrived, plus symphony afterglow, courtroom deals, and Persona sales. All spoiler-free, as always!",
+  "sections": [
+    {
+      "franchise": "Deltarune",
+      "heading": "💖🩵 Deltarune",
+      "items": [
+        {
+          "headline": "🌙 Toby's Fall newsletter is here: Chapter 6 is playable start to finish!",
+          "summary": "The wait is over for the newsletter! Toby Fox says Chapter 6 is now a structurally complete draft you can play beginning to end, with localization and early testing starting. A few scenes still need polish, so he won't rush it (it's still aimed at 2027 as a free update for owners). The team has also started on Chapter 7, and Toby says he feels more confident than ever. And yes, Queen won the fan vote (~65%), so the newsletter includes her short, silly preview scene. We won't describe it so she can watch it fresh! 👑 Toby Fox: “It's technically still Autumn!! Have an Autumn mini-newsletter!! Thanks!!”",
+          "links": [
+            {
+              "label": "",
+              "url": "https://toby.fangamer.com/newsletters/fall26/",
+              "has_preview_image": true,
+              "image": "https://images.nintendolife.com/9fccf9e070abd/1280x720.jpg"
+            },
+            {
+              "label": "View on X",
+              "url": "https://x.com/i/status/2123595524133797941"
+            },
+            {
+              "label": "Nintendo Life write-up →",
+              "url": "https://www.nintendolife.com/news/2026/11/toby-fox-shares-deltarune-chapter-6-and-7-development-update"
+            }
+          ]
+        },
+        {
+          "headline": "🎹 Piano collection shout-out + Fangamer goodies",
+          "summary": "In the newsletter Toby also cheered on Trevor Alan Gomes's new DELTARUNE Piano Collections, Vol. 2 (perfect cozy homework music). Fangamer added the BromideR & BromideF wall scroll set, and the big Deltarune holiday drop (clip-on plushes set 2, TV ita bag, cardigan, Ralsei shirt) lands Tue Nov 25. Free US shipping on Fangamer orders through Dec 1.",
+          "links": [
+            {
+              "label": "▶ Deltarune Piano Collections, Vol. 2: Album Listening Party",
+              "url": "https://www.youtube.com/watch?v=28VV8LTLDJ4",
+              "has_preview_image": true,
+              "image": "https://img.youtube.com/vi/28VV8LTLDJ4/hqdefault.jpg",
+              "preview_text": "▶ Deltarune Piano Collections, Vol. 2: Album Listening Party"
+            },
+            {
+              "label": "Piano Collections Vol. 2 (Materia Collective) →",
+              "url": "https://www.materiacollective.com/music/deltarune-piano-collections-volume-2"
+            },
+            {
+              "label": "Fangamer Deltarune shop →",
+              "url": "https://www.fangamer.com/collections/deltarune"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Undertale",
+      "heading": "💛🖤 Undertale",
+      "items": [
+        {
+          "headline": "🎻 Melbourne sang along and Sydney is next",
+          "summary": "The Determination Symphony wrapped its Melbourne shows this week. Fans posted happy photos (including a sneaky Ralsei closet cosplay 🐐) and are swapping clips of their favorite songs. Next stop: Sydney on Nov 27, then Brisbane Dec 3. Over in Japan, all 10 live CDs from the Undertale Symphonic Concert Tour 2024 (plus two piano solo albums) are getting a general release on Dec 23, with pre-orders open now. The pictured cover is one of them. 🎶 A fan's happy Melbourne symphony recap (with photos)",
+          "links": [
+            {
+              "label": "",
+              "url": "https://news.denfaminicogamer.jp/news/261109q",
+              "has_preview_image": true,
+              "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/COCQ-85675-6_ProE-1024x1024.jpg"
+            },
+            {
+              "label": "View on X",
+              "url": "https://x.com/i/status/2123763690382209057"
+            },
+            {
+              "label": "Australia tour info →",
+              "url": "https://www.tegdainty.com/tour/undertale/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️🧣 Ace Attorney",
+      "items": [
+        {
+          "headline": "🛍️ Courtroom deals and a busy week ahead",
+          "summary": "It's a quieter news day, but there are good deals around. Capcom is promoting a build-your-own bundle on Fanatical that includes the Phoenix Wright: Ace Attorney Trilogy. Fangamer's Feenie sweater and Young Phoenix & Miles pin set are live with the 25th Anniversary collection (hi, Proto Badger plush 🦡). On the calendar: the Ace Attorney Re:1 live reading play runs Nov 26–30 in Tokyo, and the 25th Anniversary café opens in Tokyo & Osaka on Dec 2.",
+          "links": [
+            {
+              "label": "",
+              "url": "https://www.fangamer.com/blogs/news/ace-attorney-ena",
+              "has_preview_image": true,
+              "image": "https://cdn.shopify.com/s/files/1/0014/1962/articles/blog-post-thumbnail-550.png"
+            },
+            {
+              "label": "View on X",
+              "url": "https://x.com/i/status/2123899200760889674"
+            },
+            {
+              "label": "Fangamer Ace Attorney collection →",
+              "url": "https://www.fangamer.com/collections/ace-attorney"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🌙✨ Persona",
+      "items": [
+        {
+          "headline": "🎭 “Persona 6 is not the end”: shorter waits ahead?",
+          "summary": "In a new SEGA interview, series producer Kazuhisa Wada confirmed Persona 6 is in development (no release window yet). He said Atlus is working so fans “won't have to wait as long” for future games. Meanwhile, Persona 4 Revival is still set for Feb 18, 2027 (Switch 2 on May 20).",
+          "links": [
+            {
+              "label": "GamesRadar+ story →",
+              "url": "https://www.gamesradar.com/games/persona/persona-6-is-not-the-end-for-the-series-lead-hints-and-atlus-is-working-to-ensure-fans-wont-have-to-wait-as-long-for-the-next-game/"
+            },
+            {
+              "label": "Persona Central →",
+              "url": "https://personacentral.com/persona-reducing-time-releases/"
+            },
+            {
+              "label": "View on X",
+              "url": "https://x.com/i/status/2123838951601406152"
+            }
+          ]
+        },
+        {
+          "headline": "🏷️ Black Friday sale + free anime on YouTube",
+          "summary": "ATLUS has Steam Black Friday deals of up to 70% off (like Persona 5 Royal) through Nov 30. Aniplex USA is also putting the Persona 3 movies, Persona 4 the Animation / Golden Animation, and Persona 5 the Animation on its YouTube channel from Nov 26 through Dec 31. Friendly heads-up: the anime retell the games' stories, so they're best saved for after playing! 💙",
+          "links": [
+            {
+              "label": "",
+              "url": "https://x.com/i/status/2123838951601406152",
+              "has_preview_image": true,
+              "image": "https://pbs.twimg.com/media/HXlkQBbXIAALSJC.jpg",
+              "preview_text": "ATLUS: “Black Friday deals are back! Get up to 70% off ATLUS games… on Steam from now until November 30th.”"
+            },
+            {
+              "label": "Aniplex announcement on X →",
+              "url": "https://x.com/i/status/2123808759491297631",
+              "preview_text": "Always 100% spoiler-free 🛡️ · Stay determined, and have a wonderful weekend! 💛 KayBayDaily 🦤🦜🕊️"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [],
+  "parse_notes": []
+}

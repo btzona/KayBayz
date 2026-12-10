@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-04",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Wed Nov 4, 2026",
+  "gmail_message_id": "1a1a932e32172c3e",
+  "gmail_thread_id": "1a1a932e32172c3e",
+  "sent_at_utc": "2026-11-05T00:54:07Z",
+  "sent_at_pacific": "2026-11-04T16:54:07-08:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Wednesday, Nov 4, 2026 · your spoiler-free fan news",
+  "intro": "Hi there! 🌟 Today brings shiny Deltarune record art, a Persona song you can sing along to in English, and a weekend Undertale concert. Let's dive in!",
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "💛 Undertale: Symphony in Newark this Saturday",
+      "items": [
+        {
+          "headline": "Symphony in Newark this Saturday",
+          "summary": "Undertale: The Determination Symphony plays NJPAC in Newark, New Jersey on Saturday, Nov 7 , with shows at 3:00 PM and 8:00 PM (Eastern). A 25-piece orchestra plays the soundtrack with gameplay footage on the big screen, and the venue even says to wear your best Undertale cosplay! Both shows were still listed as available today. Next up after that is Mesa on Nov 14.",
+          "links": [
+            {
+              "label": "See the NJPAC event page →",
+              "url": "https://www.njpac.org/event/undertale-the-determination-symphony/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "💖 Deltarune: Vinyl art by ADE",
+      "items": [
+        {
+          "headline": "Vinyl art by ADE",
+          "summary": "Fangamer showed off the cover art for the first four DELTARUNE vinyl soundtracks, drawn by the artist ADE. It's available now on the records themselves and as a poster set, which would look great on a bedroom wall. 🎶 🐦 Fangamer on X: \"The art of the first four DELTARUNE vinyl soundtracks, by ADE. Available now (on vinyl and as a poster set)\" View on X → · Fangamer DELTARUNE shop → Waiting-room reminder: Chapter 6 is still in the works, so for now it's merch and music season. Fangamer's new holiday ornaments (including the Deltarune \"Home for the Holidays\" one) are still out too.",
+          "links": [
+            {
+              "label": "View on X →",
+              "url": "https://x.com/Fangamer/status/2118025984427303268"
+            },
+            {
+              "label": "Fangamer DELTARUNE shop →",
+              "url": "https://www.fangamer.com/collections/deltarune"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ Ace Attorney: Café charms and a 25th sukajan",
+      "items": [
+        {
+          "headline": "Café charms and a 25th sukajan",
+          "summary": "Capcom Cafe in Japan spotlighted its Ace Attorney 25th collab charm keychains (¥1,320 each), with brand-new character art made just for the café. The collab runs in Ikebukuro until Nov 26 and Umeda until Nov 27. Over here, Fangamer's Ace Attorney 25th Anniversary Sukajan jacket is open for preorder, with Nina Matsumoto's design also sold as a poster.",
+          "links": [
+            {
+              "label": "View Capcom Cafe's post on X →",
+              "url": "https://x.com/Capcom_Cafe/status/2117814097043755106"
+            },
+            {
+              "label": "Fangamer sukajan post →",
+              "url": "https://x.com/Fangamer/status/2117647489801355634"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🌙 Persona: \"True Story -Revival-\" in English",
+      "items": [
+        {
+          "headline": "\"True Story -Revival-\" in English",
+          "summary": "Atlus released the English lyric video for \"True Story -Revival-\" from Persona 4 Revival, sung by Abby Trott, the English voice of Rise. It's just the first verse for now (the Japanese version has the full song). ▶️ Also new: Kadokawa's Persona Official Magazine returns on Jan 21, 2027 with a Persona 4 Revival issue and 30th-anniversary coverage, and physical copies come with two acrylic cover blocks. Persona 4 Revival launches Feb 18, 2027 (PS5, Xbox, PC) and May 20, 2027 on Switch 2.",
+          "links": [
+            {
+              "label": "Watch the lyric video on YouTube →",
+              "url": "https://www.youtube.com/watch?v=G96LTj64G8s"
+            },
+            {
+              "label": "Persona Central →",
+              "url": "https://personacentral.com/true-story-en/"
+            },
+            {
+              "label": "Magazine news →",
+              "url": "https://finalweapon.net/2026/11/04/persona-magazine-new-persona-4-revival-issue-january-2027/",
+              "preview_text": "Stay determined, and have a lovely evening! ✨ KayBayDaily 🦤🦜🕊️ Always 100% spoiler-free."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [],
+  "parse_notes": []
+}

@@ -1,0 +1,136 @@
+{
+  "date": "2026-11-05",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Thu Nov 5, 2026",
+  "gmail_message_id": "1a1ae5be801b42e4",
+  "gmail_thread_id": "1a1ae5be801b42e4",
+  "sent_at_utc": "2026-11-06T00:57:01Z",
+  "sent_at_pacific": "2026-11-05T16:57:01-08:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily",
+  "dateline": "Thu Nov 5, 2026 · Spoiler-free fan digest",
+  "intro": "Header Intro UNDERTALE DELTARUNE ACE ATTORNEY PERSONA Footer Hey friend! ☀️ A cozy Thursday roundup — fresh Determination Symphony vibes from Down Under, a soft Capcom Cafe pouch spotlight, campus-cool Persona merch, and an honest Deltarune waiting-room hug.",
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "🖤💛 Undertale",
+      "items": [
+        {
+          "headline": "Determination Symphony: Australian tour premiere!",
+          "summary": "Official tour account @UndertaleSymph cheered Melbourne tonight for the premiere of the Australian leg — and shared that there are 19 shows across North America, Europe, and Australia this month. A small batch of tickets also dropped for a Nov 20 Aussie date. For U.S. East Coast friends: Newark at NJPAC is still Saturday Nov 7 (3pm & 8pm). Wear your best cosplay if you go!",
+          "links": [
+            {
+              "label": "",
+              "url": "https://x.com/UndertaleSymph/status/2118203503512555992",
+              "has_preview_image": true,
+              "image": "https://pbs.twimg.com/media/HWVe1xxWkAAK90h.jpg"
+            },
+            {
+              "label": "View on X — 19-show November love",
+              "url": "https://x.com/UndertaleSymph/status/2118138745849549069"
+            },
+            {
+              "label": "Tour / AU tickets",
+              "url": "https://www.undertalesymphony.com/#aus"
+            },
+            {
+              "label": "NJPAC Newark Nov 7",
+              "url": "https://www.njpac.org/event/undertale-the-determination-symphony/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "💗🩵 Deltarune",
+      "items": [
+        {
+          "headline": "Waiting-room note (honest quiet day)",
+          "summary": "No brand-new Chapter drop today — and that’s okay. Toby’s summer newsletter still points Chapter 6 toward 2027 as a shorter, story-focused chapter released on its own. Earlier this week Fangamer’s holiday ornaments (including Home for the Holidays ) and the ADE vinyl/poster art set kept the Dark World cozy. Hang in there, keep humming Piano Collections Vol. 2, and we’ll ping you the second something official lands. 💙",
+          "links": [
+            {
+              "label": "",
+              "url": "https://www.fangamer.com/products/deltarune-ornament-holidays",
+              "has_preview_image": true,
+              "image": "https://cdn.shopify.com/s/files/1/0014/1962/articles/blog-post-thumbnail-547-197.png?v=1793731221"
+            },
+            {
+              "label": "Fangamer ornament day",
+              "url": "https://www.fangamer.com/blogs/news/ornament-day-2026"
+            },
+            {
+              "label": "Toby summer newsletter (Chapter 6 window)",
+              "url": "https://toby.fangamer.com/newsletters/summer26/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ Ace Attorney",
+      "items": [
+        {
+          "headline": "Capcom Cafe spotlight: velvet pouch",
+          "summary": "Capcom Cafe’s Ace Attorney 25th collab (Ikebukuro through Nov 26 / Umeda through Nov 27 ) highlighted a soft velvet pouch today (¥1,650) — perfect for little courtroom treasures. Charm keychains and other goods are still in the cafe rotation, and Fangamer’s 25th sukajan / collection remains open for preorder.",
+          "links": [
+            {
+              "label": "",
+              "url": "https://x.com/Capcom_Cafe/status/2118176491758571596",
+              "has_preview_image": true,
+              "image": "https://pbs.twimg.com/media/HVEx-QFawAA1uIF.png"
+            },
+            {
+              "label": "Fangamer Ace Attorney 25th collection",
+              "url": "https://www.fangamer.com/blogs/news/abiotic-signalis-attorney"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🌙✨ Persona",
+      "items": [
+        {
+          "headline": "Designer Gekkoukan Varsity Jacket — preorder now",
+          "summary": "",
+          "links": [
+            {
+              "label": "",
+              "url": "https://shopatlus.com/products/persona-3-reload-designer-gekkoukan-varsity-jacket",
+              "has_preview_image": true,
+              "image": "https://shopatlus.com/cdn/shop/files/P3R-Varsity-jacket-01.jpg?v=1790195747&width=900"
+            }
+          ]
+        },
+        {
+          "headline": "Atlus West",
+          "summary": "just spotlighted the SHOP ATLUS-exclusive Persona 3 Reload Designer Gekkoukan Varsity Jacket — bright blue body, black faux-leather sleeves, crest + S.E.E.S. patches, and a big Gekkoukan graphic on the back. Pre-order pricing is $144.99 (listed from $159.99). Check the size chart carefully (final sale). Calendar cuddles: Persona 5 Royal: Official Design Works (English, Udon) is due Nov 24 , and Japan’s P4 Revival in-store demos continue mid-November into December.",
+          "links": [
+            {
+              "label": "Shop the jacket",
+              "url": "https://shopatlus.com/products/persona-3-reload-designer-gekkoukan-varsity-jacket"
+            },
+            {
+              "label": "View on X — Atlus West",
+              "url": "https://x.com/Atlus_West/status/2118471000899690857"
+            },
+            {
+              "label": "P5R Official Design Works (English)",
+              "url": "https://personacentral.com/p5r-art-book-english/",
+              "preview_text": "That’s the Thursday scoop — warm, spoiler-free , and full of heart."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [
+    "With love, KayBayDaily 🦤🦜🕊️",
+    "This digest is strictly spoiler-free: announcements, merch, events, and vibes only — no plot twists or story reveals."
+  ],
+  "parse_notes": []
+}

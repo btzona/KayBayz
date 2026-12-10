@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-09",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Mon Nov 9, 2026",
+  "gmail_message_id": "1a1c2f5aa867c783",
+  "gmail_thread_id": "1a1c2f5aa867c783",
+  "sent_at_utc": "2026-11-10T00:57:22Z",
+  "sent_at_pacific": "2026-11-09T16:57:22-08:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Monday, November 9, 2026 · your cozy spoiler-free fan news",
+  "intro": "Hi there! 💛 A new week, a new batch of fun: the symphony heads to Arizona this Saturday, Ralsei got extra cozy, Ace Attorney fans can now carry an \"Objection!\" in their pocket, and Persona 4 Revival shared a sweet look at a brand-new face in Inaba.",
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "❤️ Undertale: Symphony weekend, Mesa next!",
+      "items": [
+        {
+          "headline": "Symphony weekend, Mesa next!",
+          "summary": "▶ Tap to watch the tour promo on YouTube (Nederlander Concerts) UNDERTALE: The Determination Symphony keeps rolling! On Friday, Nov 13 it plays the Victoria Theatre in Halifax, England, and on Saturday, Nov 14 it lands at the Tom and Janet Ikeda Theater at Mesa Arts Center with two shows, 3:00 PM and 8:00 PM. A 25-piece orchestra plays Toby Fox's music (program curated by Toby himself) while gameplay footage plays on a big screen above the stage. Mesa Arts Center lists tickets starting at $71.94. The tour has more than 70 shows across four continents and wraps up in February 2027. 🎻",
+          "links": [
+            {
+              "label": "Mesa show details",
+              "url": "https://www.mesaartscenter.com/show-details/undertale-the-determination-symphony"
+            },
+            {
+              "label": "Halifax tour video ▶",
+              "url": "https://www.youtube.com/watch?v=3dceAxWcYr4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "💙 Deltarune: The coziest Ralsei yet",
+      "items": [
+        {
+          "headline": "The coziest Ralsei yet",
+          "summary": "Perfect for chilly November nights: Fangamer's new Pacifying Nurse Ralsei Plush ($42) is about 28 inches long and has a removable heating pad inside that you can warm in the microwave. 🔥🐐 It was designed by Saber Murphy. Also marked new in the DELTARUNE shop are the Flowery Bromide Wall Scroll Set ($34) and the Flowery Dollar Pin ($12).",
+          "links": []
+        },
+        {
+          "headline": "Waiting room:",
+          "summary": "Toby's latest newsletter says he believes Chapter 6 can release in 2027, as its own standalone chapter.",
+          "links": [
+            {
+              "label": "See the plush",
+              "url": "https://www.fangamer.com/products/deltarune-pacifying-nurse-ralsei-plush"
+            },
+            {
+              "label": "All DELTARUNE goods",
+              "url": "https://www.fangamer.com/collections/deltarune"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ Ace Attorney: Objection on a keychain!",
+      "items": [
+        {
+          "headline": "Objection on a keychain!",
+          "summary": "Japan just got its first Ace Attorney Sound Drop gashapon: little toys that play \"Objection!\" and \"Hold it!\" whenever you want. 📣 There are five kinds, with voice lines from Phoenix and Edgeworth plus series music. Preorders are open until Nov 24 (11:59 PM Japan time), and they ship in late March 2027. It's a Japan-only release for now. Also in Japan this month: general tickets for the \"Gyakuten Saiban Re:1\" reading play (Tokyo, Nov 26–30) go on sale Nov 14, and the 25th-anniversary Capcom Cafe menus run through Nov 26 (Ikebukuro) and Nov 27 (Umeda).",
+          "links": [
+            {
+              "label": "Read about it (Japanese)",
+              "url": "https://www.inside-games.jp/article/2026/11/06/190465.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🌙 Persona: Meet Aika from Aiya",
+      "items": [
+        {
+          "headline": "Meet Aika from Aiya",
+          "summary": "Aika Nakamura, the girl from the Aiya Chinese restaurant who first showed up in the Persona 4 anime, finally appears in a game for the first time in Persona 4 Revival ! 🍜 In an interview from gamescom asia, the team explained she won't have a regular Social Link. Instead she leads new \"Location Episodes\" that send you around town, like collecting old photos of Inaba and its people. Producer Kazuhisa Wada said he first wanted a Social Link for her, but changed his mind once he saw how the finished episodes turned out. P4 Revival launches Feb 18, 2027 on PS5, Xbox Series X|S, and PC, with Switch 2 following on May 20, 2027. ▶ In case you missed it: the Kanji sizzle reel from Official ATLUS West on YouTube",
+          "links": [
+            {
+              "label": "Read the story (Japanese)",
+              "url": "https://gamestalk.net/persona-4-revival-aika-social-link-wada-location-episodes/",
+              "preview_text": "Stay determined, and have a wonderful week! 💛 KayBayDaily 🦤🦜🕊️ Always 100% spoiler-free."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [],
+  "parse_notes": []
+}

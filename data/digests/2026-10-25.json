@@ -1,0 +1,120 @@
+{
+  "date": "2026-10-25",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Sun Oct 25, 2026",
+  "gmail_message_id": "1a175829e003d9a0",
+  "gmail_thread_id": "1a175829e003d9a0",
+  "sent_at_utc": "2026-10-26T00:00:56Z",
+  "sent_at_pacific": "2026-10-25T17:00:56-07:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Sunday, October 25, 2026 · your cozy, spoiler-free fan digest ✨",
+  "intro": null,
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "❤️ UNDERTALE",
+      "items": [
+        {
+          "headline": "A glowing new Determination Symphony review + the next stops",
+          "summary": "UnGeek just published a review (Oct 25) of the Manila concert, calling it “a truly magical experience” : fans in cosplay, fun lobby photo spots, and merch like a MEGALOVANIA music box that flew off the shelves. 🎶 (Heads-up: the full review walks through the show's setlist and on-screen moments, so skip it if you want to stay totally fresh!)",
+          "links": []
+        },
+        {
+          "headline": "Next stops:",
+          "summary": "Washington DC on Nov 1 (the official site says “Last Ticket” for the matinee), then St. Louis Nov 3, Fort Lauderdale Nov 5, and Orlando + Newark Nov 7. Close to home: the Mesa, AZ matinee on Nov 14 is listed as SOLD OUT . 🌵",
+          "links": [
+            {
+              "label": "Read the review →",
+              "url": "https://www.ungeek.ph/2026/10/undertale-the-determination-symphony-a-truly-magical-experience/"
+            },
+            {
+              "label": "Tour dates →",
+              "url": "https://www.undertalesymphony.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "💖 DELTARUNE",
+      "items": [
+        {
+          "headline": "Waiting room (with a countdown!) 🎹",
+          "summary": "No brand-new official Deltarune news today. Toby and the team are working on Chapter 6, which is aimed at 2027 .",
+          "links": []
+        },
+        {
+          "headline": "Reminder:",
+          "summary": "the Japanese Deltarune Chapter 1 & 2 piano score books come out in just 2 days (Oct 27) , and another one follows on Oct 30 .",
+          "links": [
+            {
+              "label": "Read the latest official newsletter →",
+              "url": "https://toby.fangamer.com/newsletters/summer26/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ ACE ATTORNEY",
+      "items": [
+        {
+          "headline": "A quiet day in court",
+          "summary": "No new Ace Attorney announcements today. Two reminders: the 25th-anniversary Capcom Cafe collab in Japan runs until late November (Nov 26 Ikebukuro / Nov 27 Umeda), and Dual Destinies VR is still on the way to Meta Quest in 2027. 🕶️",
+          "links": [
+            {
+              "label": "Rewatch the Dual Destinies VR announcement trailer",
+              "url": "https://www.youtube.com/watch?v=-674m8jJ0Ac"
+            },
+            {
+              "label": "Cafe collab details",
+              "url": "https://quest-board.jp/en/quests/and-25-and-000006073-000013450/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🌙 PERSONA",
+      "items": [
+        {
+          "headline": "New Persona 4 Revival hype clip from ATLUS West 🔥",
+          "summary": "ATLUS West: “No matter what it takes 🔥” (30-second pre-order clip, posted today) · View on X Yesterday they also shared a “Turn-based combat for your feed 💥” clip showing off battles. Persona 4 Revival launches Feb 18, 2027 (Switch 2 version May 20, 2027). ▶️ Watch the New Features Overview Trailer (gameplay features only)",
+          "links": [
+            {
+              "label": "View on X",
+              "url": "https://x.com/Atlus_West/status/2114409253230297482"
+            },
+            {
+              "label": "“Turn-based combat for your feed 💥” clip",
+              "url": "https://x.com/Atlus_West/status/2114054315979530603"
+            },
+            {
+              "label": "Watch the New Features Overview Trailer",
+              "url": "https://www.youtube.com/watch?v=q6i8o3kkO9k"
+            }
+          ]
+        },
+        {
+          "headline": "Reminders:",
+          "summary": "the Persona 5 Royal x Seven Deadly Sins: Grand Cross collab starts Oct 29 , and Japan's Persona Quiz is Oct 31 . 🎃",
+          "links": []
+        },
+        {
+          "headline": "KayBayDaily 🦤🦜🕊️",
+          "summary": "",
+          "links": []
+        }
+      ]
+    }
+  ],
+  "footer": [
+    "This digest is spoiler-free: just news, merch, events, and trailers. Happy almost-Halloween! 🎃"
+  ],
+  "parse_notes": []
+}

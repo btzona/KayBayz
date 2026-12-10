@@ -1,0 +1,99 @@
+{
+  "date": "2026-10-31",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Sat Oct 31, 2026",
+  "gmail_message_id": "1a19464eb087c4ca",
+  "gmail_thread_id": "1a19464eb087c4ca",
+  "sent_at_utc": "2026-10-31T23:56:44Z",
+  "sent_at_pacific": "2026-10-31T16:56:44-07:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Happy Halloween! 🎃 Saturday, Oct 31, 2026",
+  "intro": "Spooky-season hello! Today is DELTARUNE's 8th birthday (Chapter 1 first came out on Halloween 2018), a brand-new piano album just dropped, and the Undertale orchestra hits Washington DC tomorrow. 🕯️",
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "💛 Undertale: The Symphony Reaches DC Tomorrow",
+      "items": [
+        {
+          "headline": "The Symphony Reaches DC Tomorrow",
+          "summary": "UNDERTALE: The Determination Symphony plays The Anthem in Washington DC on Sunday, Nov 1, with two shows (3 PM and 8 PM Eastern). The official tour site lists the matinee as sold out, while the evening show still had tickets listed. It's a 25-piece orchestra playing newly arranged music with gameplay footage on a big screen above the stage. Next up after DC is Newark on Nov 7.",
+          "links": [
+            {
+              "label": "🎻 Tour dates & tickets",
+              "url": "https://www.undertalesymphony.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "🎂 Deltarune: Happy 8th Birthday + Piano Collections Vol. 2",
+      "items": [
+        {
+          "headline": "Happy 8th Birthday + Piano Collections Vol. 2",
+          "summary": "Halloween is DELTARUNE's anniversary, since Chapter 1 first appeared on Oct 31, 2018! Celebrating right on time, Materia Collective released DELTARUNE Piano Collections Vol. 2 : Toby Fox's music arranged and performed by Trevor Alan Gomes, with a Dolby Atmos mix. It's out on 2xLP vinyl, CD, sheet music, and streaming. \"DELTARUNE Piano Collections Vol. 2 is here!\" — @MateriaColl",
+          "links": [
+            {
+              "label": "View on X 🎹",
+              "url": "https://x.com/i/status/2116214363207991441",
+              "preview_text": "Perfect Halloween timing: Fangamer posted a little video introducing the new Jackenstein plush in its official DELTARUNE collection. 🎃"
+            },
+            {
+              "label": "View the Jackenstein video on X →",
+              "url": "https://x.com/i/status/2116237805345284262",
+              "preview_text": "Waiting-room note: no Halloween newsletter from Toby yet. The latest official word (summer newsletter) is that Chapter 6 is aiming for 2027."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ Ace Attorney: Quiet Courtroom Today",
+      "items": [
+        {
+          "headline": "Quiet Courtroom Today",
+          "summary": "No big new announcements in the last day or two, but the 25th-anniversary party keeps going. Fangamer's Ace Attorney 25th Anniversary Collection is out (Psyche-Lock necklace, Proto Badger clip-on plush, poster), with preorders open for a sukajan jacket and a Steel Samurai plush that plays the show's theme song. In Japan, the Capcom Cafe collab runs through Nov 26–27.",
+          "links": [
+            {
+              "label": "🔍 See the Fangamer collection",
+              "url": "https://www.fangamer.com/blogs/news/abiotic-signalis-attorney"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🌙 Persona: Halloween Art, a Quiz & Big Numbers",
+      "items": [
+        {
+          "headline": "Halloween Art, a Quiz & Big Numbers",
+          "summary": "For Halloween, the official Persona team shared a fun illustration that Persona 4 Revival's art director drew between work. 👻 Also happening right now: the Persona 30th-anniversary Persona Quiz (50 questions, retry as often as you like) runs from Oct 31 until Nov 1 at 6 PM Japan time. Fun extras: SEGA's latest report says the Persona 5 series has passed 15.5 million copies sold, and Persona 4 Revival devs gave new interviews about its battle tuning and new Location Episodes. P4 Revival launches Feb 18, 2027 (Switch 2 on May 20, 2027).",
+          "links": [
+            {
+              "label": "View the art on X 🎃",
+              "url": "https://x.com/i/status/2116440675009114452"
+            },
+            {
+              "label": "Take the Persona Quiz (Japanese) →",
+              "url": "https://p-ch.jp/p30th/persona-quiz/"
+            },
+            {
+              "label": "P5 sales story →",
+              "url": "https://personacentral.com/p5-series-sales/",
+              "preview_text": "Have a cozy, candy-filled Halloween! 🍬"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [
+    "Always 100% spoiler-free. 💌 With love, KayBayDaily 🦤🦜🕊️"
+  ],
+  "parse_notes": []
+}

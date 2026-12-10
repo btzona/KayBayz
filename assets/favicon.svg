@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="KayBayZ">
+  <rect width="64" height="64" rx="18" fill="#FFF4EA"/>
+  <circle cx="20" cy="38" r="13" fill="#E25B78"/>
+  <circle cx="33" cy="22" r="12" fill="#6D4CC4"/>
+  <circle cx="46" cy="38" r="12" fill="#F0B429"/>
+  <path d="M8 40 L16 36 L9 32" fill="#8C1D3D"/>
+  <path d="M56 36 L48 33 L55 28" fill="#6D4700"/>
+  <path d="M33 12 L37 16 L33 18" fill="#3D2778"/>
+  <circle cx="16" cy="36" r="1.5" fill="#FFF4EA"/>
+  <circle cx="30" cy="20" r="1.4" fill="#FFF4EA"/>
+  <circle cx="43" cy="36" r="1.4" fill="#2A2140"/>
+</svg>

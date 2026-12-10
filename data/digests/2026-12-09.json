@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-09",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Wed Dec 9, 2026",
+  "gmail_message_id": "1a25d7ba264184f6",
+  "gmail_thread_id": "1a25d7ba264184f6",
+  "sent_at_utc": "2026-12-10T01:05:13Z",
+  "sent_at_pacific": "2026-12-09T17:05:13-08:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Wednesday, Dec 9, 2026 — your cozy spoiler-free fan digest 💛",
+  "intro": null,
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "🖤⭐ Undertale",
+      "items": [
+        {
+          "headline": "Fan-made 3DS port (unofficial)",
+          "summary": "A fan team has released a full, unofficial Undertale port for Nintendo 3DS, 3DS XL and 2DS. It runs at 30 FPS and uses both screens. Fan-made, so please treat it as a community project.",
+          "links": [
+            {
+              "label": "Read more: 80.lv →",
+              "url": "https://80.lv/articles/undertale-is-now-playable-on-nintendo-3ds"
+            }
+          ]
+        },
+        {
+          "headline": "Orchestral concert in Tokyo",
+          "summary": "An Undertale orchestral concert is listed for April 24–25, 2027 at Kokugikan in Tokyo.",
+          "links": [
+            {
+              "label": "Read more: Search for details →",
+              "url": "https://www.google.com/search?q=Undertale+orchestra+concert+Kokugikan+April+2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "💗💎 Deltarune",
+      "items": [
+        {
+          "headline": "Waiting-room note",
+          "summary": "Toby Fox's latest development update says Chapter 6 can be played start to finish as a draft, with polish and localization still underway. Chapter 7 work has begun. There is no release date yet, so we're still waiting patiently.",
+          "links": [
+            {
+              "label": "Read more: Nintendo Life →",
+              "url": "https://www.nintendolife.com/news/2026/11/toby-fox-shares-deltarune-chapter-6-and-7-development-update"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️📜 Ace Attorney",
+      "items": [
+        {
+          "headline": "25th Anniversary Café, Tokyo & Osaka",
+          "summary": "The collaboration café runs in Tokyo (Ikebukuro) from Dec 2, 2026 to Jan 11, 2027. It has themed menus, new artwork and merch, and character-panel seats.",
+          "links": [
+            {
+              "label": "Read more: Official (Japanese) →",
+              "url": "https://www.medicos-e.net/newsdetail/gyakuten-saiban/"
+            }
+          ]
+        },
+        {
+          "headline": "eeo Store merch pop-up",
+          "summary": "A new eeo Store collection with Makoto Senzaki artwork is available in Ikebukuro Dec 18–31.",
+          "links": [
+            {
+              "label": "Read more: Noisy Pixel →",
+              "url": "https://noisypixel.net/ace-attorney-eeo-store-merchandise-makoto-senzaki-artwork/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🌙✨ Persona",
+      "items": [
+        {
+          "headline": "P1 & P2 remakes “under internal review”",
+          "summary": "Series producer Kazuhisa Wada says Atlus is reviewing Persona 1 and 2 remakes internally. Nothing is greenlit yet, but it's a step up from his September comment.",
+          "links": [
+            {
+              "label": "Read more: Polygon →",
+              "url": "https://www.polygon.com/persona-1-2-remakes-being-discussed-atlus-rpg/"
+            }
+          ]
+        },
+        {
+          "headline": "Persona orchestra at The Game Awards – tomorrow!",
+          "summary": "The Persona live orchestra performance is slated for The Game Awards on Thu Dec 10. Fans are speculating about further news, but nothing is confirmed by Atlus.",
+          "links": [
+            {
+              "label": "Read more: GameRant →",
+              "url": "https://gamerant.com/persona-6-trailer-talk-live-orchestra-game-awards/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [
+    "Strictly spoiler-free: announcements, merch, events and release news only. With love, KayBayDaily 🦤🦜🕊️"
+  ],
+  "parse_notes": []
+}

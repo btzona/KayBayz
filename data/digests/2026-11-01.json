@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-01",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Sun Nov 1, 2026",
+  "gmail_message_id": "1a199be67a7c3548",
+  "gmail_thread_id": "1a199be67a7c3548",
+  "sent_at_utc": "2026-11-02T00:52:34Z",
+  "sent_at_pacific": "2026-11-01T16:52:34-08:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Sunday, November 1, 2026 · your cozy, spoiler-free fan news",
+  "intro": "Happy first day of November! 🍂 Today the music is the big story: an Undertale orchestra is playing in Washington, DC right now.",
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "💛 Undertale: The Symphony is in DC today!",
+      "items": [
+        {
+          "headline": "The Symphony is in DC today!",
+          "summary": "UNDERTALE: The Determination Symphony is playing two seated shows at The Anthem in Washington, DC today, a 3:00 PM matinee (sold out) and an 8:00 PM evening show. A 25-piece orchestra plays newly arranged music from the game while gameplay footage plays on a big screen above the stage. Fans around the world are sharing the excitement too: people posted photos from the tour's stop in Kaohsiung, Taiwan, and the Victoria Theatre in Halifax, England listed the symphony among its November shows. The next US stop is Newark on November 7.",
+          "links": [
+            {
+              "label": "🐦 View on X: \"Undertale Determination Symphony DC is today!\"",
+              "url": "https://x.com/jessayleee/status/2116938455397875902"
+            },
+            {
+              "label": "🐦 View on X: fan photos from Kaohsiung",
+              "url": "https://x.com/yuehzai/status/2116915950348083703"
+            },
+            {
+              "label": "🎻 Official tour dates",
+              "url": "https://www.undertalesymphony.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "🩷 Deltarune: cozy waiting room 🩵",
+      "items": [
+        {
+          "headline": "cozy waiting room 🩵",
+          "summary": "A quiet day for Deltarune, but there's still something new to enjoy: DELTARUNE Piano Collections Vol. 2 from Materia Collective just came out on October 30, so it's a perfect weekend soundtrack. On the bigger picture, Toby Fox's latest newsletter says the team is working on Chapter 6 and hopes to release it in 2027.",
+          "links": [
+            {
+              "label": "📬 Toby Fox's latest newsletter",
+              "url": "https://toby.fangamer.com/newsletters/summer26/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ Ace Attorney: quiet court, happy fans",
+      "items": [
+        {
+          "headline": "quiet court, happy fans",
+          "summary": "No new announcements from Capcom today. Fans spent Halloween weekend sharing Ace Attorney cosplay and fan art to keep the 25th-anniversary party going. Things to look forward to: Ace Attorney: Dual Destinies VR for Meta Quest is coming in 2027 (you can shout \"Objection!\" out loud!), a Japanese reading-play stage show runs in Tokyo Nov 26–30, and lots of fans are hoping for news at The Game Awards on December 10.",
+          "links": [
+            {
+              "label": "🥽 Dual Destinies VR official site",
+              "url": "https://ace-attorney-vr.amata.co.jp/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🌙 Persona: new 30th-anniversary art",
+      "items": [
+        {
+          "headline": "new 30th-anniversary art",
+          "summary": "The PERSONA 30th Anniversary Exhibition revealed its fourth special illustration today, this one starring the Persona 3 protagonist. The exhibition runs in Japan from January 21 to February 7, 2027. Persona Central also shared the cover for Persona 5 manga Volume 17 . One rumor is going around too: a short clip that looks like a remake of the very first Persona game showed up online on Halloween. Atlus hasn't confirmed anything, so treat it as a maybe. Meanwhile, Persona 4 Revival is still set for February 18, 2027 (Switch 2 on May 20, 2027), and its Shadow trailer is a fun, spoiler-free rewatch:",
+          "links": [
+            {
+              "label": "▶️ Watch on YouTube: Persona 4 Revival Shadow Trailer",
+              "url": "https://www.youtube.com/watch?v=205HU6KDbHw"
+            },
+            {
+              "label": "🐦 View on X: P3 exhibition illustration",
+              "url": "https://x.com/Persona_Central/status/2116835203004186939"
+            },
+            {
+              "label": "🐦 View on X: P5 manga Vol. 17 cover",
+              "url": "https://x.com/Persona_Central/status/2117005198270812222",
+              "preview_text": "Stay determined and have a wonderful week ahead! 💛 KayBayDaily 🦤🦜🕊️ · always 100% spoiler-free"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [],
+  "parse_notes": []
+}

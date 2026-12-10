@@ -1,0 +1,147 @@
+{
+  "date": "2026-10-26",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Mon Oct 26, 2026",
+  "gmail_message_id": "1a17aa1f8e5b3d34",
+  "gmail_thread_id": "1a17aa1f8e5b3d34",
+  "sent_at_utc": "2026-10-26T23:53:17Z",
+  "sent_at_pacific": "2026-10-26T16:53:17-07:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Monday, October 26, 2026 · your spoiler-free fan-news digest 💌",
+  "intro": "Hi there! 🌟 Happy Monday! Today we've got a new Persona art reveal, Deltarune piano books coming out tomorrow, Undertale concert cheers, and a little Ace Attorney stage surprise. Let's go!",
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "💛 UNDERTALE — Manila memories & DC this Sunday!",
+      "items": [
+        {
+          "headline": "Manila memories & DC this Sunday!",
+          "summary": "Another happy review from the Philippines! POP! Inquirer wrote up the Oct 17 Determination Symphony show in Manila: lots of fans of all ages came in colorful cosplay, the crowd clapped along to the beat, and everyone got to sing along karaoke-style with lyrics on the big screen. They called it “a love letter to the game and its devoted fan base.” 🎻✨",
+          "links": [
+            {
+              "label": "",
+              "url": "https://store.steampowered.com/app/391540/UNDERTALE/",
+              "has_preview_image": true,
+              "image": "https://cdn.akamai.steamstatic.com/steam/apps/391540/header.jpg"
+            }
+          ]
+        },
+        {
+          "headline": "Next stop:",
+          "summary": "Washington, DC at The Anthem on Sunday, Nov 1 (3:00pm matinee and 8:00pm show, Eastern). The official tour site shows the matinee at “Last Ticket.” Our own Mesa, AZ show on Nov 14 is still sold out. 🎮 Still on sale: a deal tracker says UNDERTALE is still 75% off on Steam ($2.49) through Nov 1 . Double-check the price on Steam before buying!",
+          "links": [
+            {
+              "label": "📰 Read the review",
+              "url": "https://pop.inquirer.net/385139/undertale-the-determination-symphony-gives-filipino-fans-an-immersive-nostalgic-experience"
+            },
+            {
+              "label": "🎟️ US tour dates",
+              "url": "https://www.undertalesymphony.com/usa"
+            },
+            {
+              "label": "🛒 Steam page",
+              "url": "https://store.steampowered.com/app/391540/UNDERTALE/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "💗 DELTARUNE — Piano books out TOMORROW! 🎹",
+      "items": [
+        {
+          "headline": "Piano books out TOMORROW! 🎹",
+          "summary": "",
+          "links": [
+            {
+              "label": "",
+              "url": "https://www.atpress.ne.jp/news/7718353",
+              "has_preview_image": true,
+              "image": "https://www.atpress.ne.jp/attachments/nT8ZQ8eGvwrL5QJO7UC2.jpg",
+              "preview_text": "The countdown is almost over! Yamaha Music's press release lists the Japanese editions of the official DELTARUNE Chapter 1 and Chapter 2 Piano Scores for Tuesday, Oct 27 in Japan. 🎶"
+            }
+          ]
+        },
+        {
+          "headline": "Chapter 1:",
+          "summary": "40 songs, 76 pages",
+          "links": []
+        },
+        {
+          "headline": "Chapter 2:",
+          "summary": "47 songs, 102 pages ¥3,630 each, intermediate level, plus a special interview with Toby Fox and Materia Editions 🎧 Fan vibes: on X this weekend, Deltarune and Pizza Tower fans had a silly, friendly “whose soundtrack is better?” meme battle, with lots of fan art. (Toby says Chapter 6 is still planned for 2027!)",
+          "links": [
+            {
+              "label": "📘 Yamaha press release (JP)",
+              "url": "https://www.atpress.ne.jp/news/7718353"
+            },
+            {
+              "label": "🎹 Ch1 book",
+              "url": "https://www.ymm.co.jp/p/detail.php?code=GTP01103194"
+            },
+            {
+              "label": "🎹 Ch2 book",
+              "url": "https://www.ymm.co.jp/p/detail.php?code=GTP01103195"
+            },
+            {
+              "label": "𝕏 View on X: soundtrack showdown",
+              "url": "https://x.com/i/trending/2114485598056780283"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ ACE ATTORNEY — Waiting room + a courtroom on stage",
+      "items": [
+        {
+          "headline": "Waiting room + a courtroom on stage",
+          "summary": "🎭 Reading play “Gyakuten Saiban Re:1 (Reboot 1)” : Japan's Animax is putting on a live voice-acted reading play based on the first two cases of the first game. It runs Nov 26–30 at Theatre 1010 in Tokyo, with 9 shows. Toshiya Miyata of Kis-My-Ft2 is one of several actors taking turns as Phoenix, and the cast has 19 performers in all. To celebrate, Animax is also showing marathons of the Ace Attorney anime on Nov 28–29 (Japan TV). ☕ Reminder: the 25th-anniversary Capcom Cafe collab in Japan runs through Nov 26 (Ikebukuro) and Nov 27 (Umeda).",
+          "links": [
+            {
+              "label": "",
+              "url": "https://prtimes.jp/main/html/rd/p/000000593.000003633.html",
+              "has_preview_image": true,
+              "image": "https://prcdn.freetls.fastly.net/release_image/3633/593/3633-593-355bb1a5e599819573c6d47581ccf1d4-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=1200&height=630",
+              "preview_text": "Quiet day in court: no new Ace Attorney announcements in the last couple of days. 🕰️ So here's a fun one we haven't covered yet!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🌙 PERSONA — A new 30th-anniversary art reveal!",
+      "items": [
+        {
+          "headline": "A new 30th-anniversary art reveal!",
+          "summary": "Today the official PERSONA 30th EX. account showed the second of eight brand-new illustrations: the Persona 2: Innocent Sin protagonist (Tatsuya Suou)! 🎨 The first one, the original Revelations: Persona hero, came out Oct 23. More drawings will keep arriving on the exhibition's X account, and ticket info is due in November . The show runs Jan 21–Feb 7, 2027 at the Ueno Royal Museum in Tokyo. 👕 New merch: OTAKU launched a Persona 30th-anniversary collection with shirts, hoodies, keychains, LED lamps, a Persona 3 Reload blue track jacket, and a Persona 4 Golden lightbox. 📅 Coming up: the P5R x Seven Deadly Sins: Grand Cross collab starts Oct 29 , and the Persona Quiz is Oct 31 .",
+          "links": [
+            {
+              "label": "",
+              "url": "https://x.com/P30th_EX/status/2114658295529246878",
+              "has_preview_image": true,
+              "image": "https://pbs.twimg.com/media/HViHI4vbgAAFX5R.jpg"
+            },
+            {
+              "label": "📰 Final Weapon story",
+              "url": "https://finalweapon.net/2026/10/26/persona-30th-anniversary-exhibition-protagonist-character-visuals/"
+            },
+            {
+              "label": "👕 OTAKU merch",
+              "url": "https://finalweapon.net/2026/10/26/otaku-persona-30th-anniversary-merchandise-collaboration/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [
+    "Stay determined, and see you tomorrow! 💛 KayBayDaily 🦤🦜🕊️ This digest is always spoiler-free: no plot twists, endings, or story secrets, just news, merch, events, and good vibes."
+  ],
+  "parse_notes": []
+}

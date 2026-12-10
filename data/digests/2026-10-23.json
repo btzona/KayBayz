@@ -1,0 +1,120 @@
+{
+  "date": "2026-10-23",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Fri Oct 23, 2026",
+  "gmail_message_id": "1a16b30500246ed1",
+  "gmail_thread_id": "1a16b30500246ed1",
+  "sent_at_utc": "2026-10-23T23:54:51Z",
+  "sent_at_pacific": "2026-10-23T16:54:51-07:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Friday, October 23, 2026 · your spoiler-free fan news",
+  "intro": "Happy Friday! 🎉 Persona had a huge news day, the Undertale concert is in Charlotte tonight, and there's a little something for everyone else too.",
+  "sections": [
+    {
+      "franchise": "Persona",
+      "heading": "🔮 Persona: welcome to the Velvet Room!",
+      "items": [
+        {
+          "headline": "welcome to the Velvet Room!",
+          "summary": "ATLUS West announced the English voices for two Velvet Room regulars in Persona 4 Revival : Kirk Thornton returns as Igor and Marisha Ray voices Margaret. ATLUS also shared a look at the Velvet Room itself, where you fuse Personas, pick up skill cards from Marie, and check a daily \"Fusion Forecast\" for bonus effects. Japan is getting free in-store demos from Nov 14 to Dec 13, with Teddie popping in for meet-and-greets on Nov 21 (Akiba) and Nov 29 (Umeda). 🐻 The game launches Feb 18, 2027 (Switch 2 on May 20, 2027).",
+          "links": [
+            {
+              "label": "View on X",
+              "url": "https://x.com/Atlus_West/status/2113676917127696577"
+            },
+            {
+              "label": "Velvet Room details",
+              "url": "https://finalweapon.net/2026/10/23/persona-4-revival-reveals-velvet-room-information-and-japanese-in-store-demos/"
+            }
+          ]
+        },
+        {
+          "headline": "🖼️ A giant Persona 30th art exhibition",
+          "summary": "The PERSONA 30th EX. exhibition in Tokyo (Ueno Royal Museum, Jan 21 to Feb 7, 2027) revealed a key visual drawn by series artist Shigenori Soejima and opened its website. New illustrations of eight series heroes are being revealed one a day on the exhibition's X account, plus there'll be Persona 4 Revival art and 3D models on display. Tickets come in November. ✨ Also today: a Persona 5 Royal collab with The Seven Deadly Sins: Grand Cross was announced ( View on X ), and Japan's official 50-question \"Persona Quiz\" runs Oct 31 to Nov 1. ▶️ Weekend jam: the official \"Prime Time Golden Hour Show\" lyric video. Watch on YouTube",
+          "links": [
+            {
+              "label": "Read on Persona Central",
+              "url": "https://personacentral.com/persona-30th-ex/"
+            },
+            {
+              "label": "@P30th_EX on X",
+              "url": "https://x.com/P30th_EX"
+            },
+            {
+              "label": "View on X",
+              "url": "https://x.com/i/status/2113515119875699200"
+            },
+            {
+              "label": "",
+              "url": "https://www.youtube.com/watch?v=IiK7fCz6mu4",
+              "has_preview_image": true,
+              "image": "https://img.youtube.com/vi/IiK7fCz6mu4/hqdefault.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Undertale",
+      "heading": "💛 Undertale: Charlotte tonight, Durham tomorrow",
+      "items": [
+        {
+          "headline": "Charlotte tonight, Durham tomorrow",
+          "summary": "",
+          "links": []
+        },
+        {
+          "headline": "UNDERTALE: The Determination Symphony",
+          "summary": "plays Charlotte's Ovens Auditorium tonight at 8pm ET, with game footage on a big screen above the orchestra. Tomorrow (Sat, Oct 24) it moves to DPAC in Durham. Fans heading in have been posting their excitement all day. 🎻",
+          "links": [
+            {
+              "label": "View on X",
+              "url": "https://x.com/TheBOplex/status/2113628514838552627"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "💗 Deltarune: piano week is almost here",
+      "items": [
+        {
+          "headline": "piano week is almost here",
+          "summary": "A cozy waiting-room note: no new official news today, but the countdown is short! The Japanese Deltarune piano books arrive Oct 27 and Piano Collections Vol. 2 on Oct 30 . Toby Fox's latest newsletter still says Chapter 6 is planned for 2027. 🎹 Fun community bit: lots of fans are showing off their Fangamer Deltarune plushies this week, and a fan music group released a piano arrangement album of Chapter 5 tunes called \"DELTA 5!!\" (fan-made, not official).",
+          "links": [
+            {
+              "label": "Toby's newsletter",
+              "url": "https://toby.fangamer.com/newsletters/summer26/"
+            },
+            {
+              "label": "Fan album on X",
+              "url": "https://x.com/FutureLinkSound/status/2113193658010997159"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ Ace Attorney: a quiet day in court",
+      "items": [
+        {
+          "headline": "a quiet day in court",
+          "summary": "No big announcements today, so here's what's still going: Fangamer's newest Ace Attorney piece has fans quoting Edgeworth (\"You do make trials... ridiculous, Mr. Wright\"), the 25th-anniversary Capcom Cafe collab in Japan runs until late November, and the Ace Attorney Anthology is still half off on Switch ($29.99) through Nov 5.",
+          "links": [
+            {
+              "label": "View on X",
+              "url": "https://x.com/Fangamer/status/2113320255468814377",
+              "preview_text": "Have a great weekend! 🌟 Always 100% spoiler-free. KayBayDaily 🦤🦜🕊️"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [],
+  "parse_notes": []
+}

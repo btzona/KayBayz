@@ -1,0 +1,92 @@
+{
+  "date": "2026-10-30",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Fri Oct 30, 2026",
+  "gmail_message_id": "1a18f3b49f984d5a",
+  "gmail_thread_id": "1a18f3b49f984d5a",
+  "sent_at_utc": "2026-10-30T23:53:09Z",
+  "sent_at_pacific": "2026-10-30T16:53:09-07:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Friday, October 30, 2026",
+  "intro": "Happy Friday! Here's today's spoiler-free roundup of Undertale, Deltarune, Ace Attorney, and Persona news. 🎃",
+  "sections": [
+    {
+      "franchise": "Deltarune",
+      "heading": "💗 DELTARUNE: Piano Collections, Vol. 2 is out today!",
+      "items": [
+        {
+          "headline": "Piano Collections, Vol. 2 is out today!",
+          "summary": "Materia Collective released the official DELTARUNE Piano Collections, Volume 2 , with music from Chapters 1 through 4 arranged and performed by Trevor Alan Gomes. Every track comes with watercolor artwork, and you can stream it, buy it digitally, or pick up a 2xLP vinyl, a CD digibook, or the sheet music book if you want to play the songs yourself. 🎹",
+          "links": [
+            {
+              "label": "See tour dates",
+              "url": "https://www.undertalesymphony.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Undertale",
+      "heading": "💛 UNDERTALE: The Determination Symphony reaches DC this Sunday",
+      "items": [
+        {
+          "headline": "The Determination Symphony reaches DC this Sunday",
+          "summary": "The 25-piece orchestra tour plays The Anthem in Washington, DC on Sunday, Nov 1 , with a 3:00 PM matinee and an 8:00 PM evening show. The official site shows the matinee as sold out, and the evening show was still listed by ticket sellers. Gameplay footage plays on a big screen above the orchestra while they travel from the Ruins all the way to New Home. 🎻",
+          "links": [
+            {
+              "label": "Read more",
+              "url": "https://essential-japan.com/news/persona-fully-reveals-new-30th-anniversary-collection-spanning-the-entire-rpg-series/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "💙 PERSONA: 30th anniversary Ichiban Kuji fully revealed",
+      "items": [
+        {
+          "headline": "30th anniversary Ichiban Kuji fully revealed",
+          "summary": "Bandai revealed the full lineup for the Ichiban Kuji Persona Series 30th ANNIVERSARY in Japan. Headliners are figures of the Persona 3, 4, and 5 protagonists plus a 40 cm Last One display of heroes from across the series. Every ¥850 draw wins a prize. It starts at Lawson and other shops in Japan on Nov 28, with online sales from Dec 1. ⭐",
+          "links": []
+        },
+        {
+          "headline": "Also:",
+          "summary": "RPG Site has a handy list of the Persona 4 Revival voice cast so far, in English and Japanese, including Laila Berzins as Teddie and Kappei Yamaguchi returning in Japanese. 🐻 Persona 4 Revival launches Feb 18, 2027. See the cast list",
+          "links": [
+            {
+              "label": "See the cast list",
+              "url": "https://www.rpgsite.net/news/20715-persona-4-revival-english-japanese-full-voice-cast-revealed-so-far"
+            },
+            {
+              "label": "",
+              "url": "https://www.youtube.com/watch?v=-674m8jJ0Ac",
+              "has_preview_image": true,
+              "image": "https://img.youtube.com/vi/-674m8jJ0Ac/hqdefault.jpg"
+            },
+            {
+              "label": "Merch details",
+              "url": "https://quest-board.jp/en/quests/10-000006113-000013450/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "❤️ ACE ATTORNEY: Waiting-room note",
+      "items": [
+        {
+          "headline": "Waiting-room note",
+          "summary": "A quiet day in court! The newest things to look at are Capcom's 25th anniversary goods with brand-new art by Kazuya Nuri and Takuro Fuse (acrylic stands, illustration cards, and chibi Phoenix and Edgeworth plushies, shipping from spring 2027), and the announcement trailer for Dual Destinies VR , coming to Meta Quest in 2027, where you can shout OBJECTION! out loud. ⚖️ Have a cozy, determined weekend! 🍂 KayBayDaily 🦤🦜🕊️ Always spoiler-free.",
+          "links": []
+        }
+      ]
+    }
+  ],
+  "footer": [],
+  "parse_notes": []
+}

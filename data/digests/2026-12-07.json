@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-07",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Mon Dec 7, 2026",
+  "gmail_message_id": "1a25333c51020467",
+  "gmail_thread_id": "1a25333c51020467",
+  "sent_at_utc": "2026-12-08T01:10:31Z",
+  "sent_at_pacific": "2026-12-07T17:10:31-08:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Monday, December 7, 2026 · your cozy fan-news roundup",
+  "intro": "Happy Monday! 🌟 Persona has the big news today: a Game Awards concert this Thursday and a fun new P4 Revival trailer. Plus a Fangamer reminder (the deadline is tomorrow!) and Ace Attorney's next stage play. View on X (@thegameawards) Persona Central Nintendo Life ▶ Watch on YouTube RPG Site",
+  "sections": [
+    {
+      "franchise": "Persona",
+      "heading": "🎭 Persona — a big week ahead!",
+      "items": [
+        {
+          "headline": "a big week ahead!",
+          "summary": "",
+          "links": []
+        },
+        {
+          "headline": "🎻 Persona is coming to The Game Awards!",
+          "summary": "The Game Awards revealed that their orchestra will play a special live performance of Persona music for the series' 30th anniversary. It airs this Thursday, December 10 . Fans everywhere are hoping it might come with some Persona 6 news too. Nothing is confirmed, but it's fun to wonder! 🤞",
+          "links": []
+        },
+        {
+          "headline": "📺 New Persona 4 Revival \"Character Highlight\" trailer!",
+          "summary": "Atlus put out a cheerful 1.5-minute trailer today all about hanging out with the Investigation Team. It's just friends and good vibes, no story spoilers. P4 Revival launches February 18, 2027 on PS5, Xbox Series X|S and PC, and on May 20, 2027 for Switch 2.",
+          "links": [
+            {
+              "label": "View on X (@Fangamer)",
+              "url": "https://x.com/Fangamer/status/2130022032666460556"
+            },
+            {
+              "label": "View on X (@UndertaleSymph)",
+              "url": "https://x.com/UndertaleSymph/status/2128689393594781735"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Undertale",
+      "heading": "💛 Undertale — waiting room (with a reminder!)",
+      "items": [
+        {
+          "headline": "waiting room (with a reminder!)",
+          "summary": "Quiet day for brand-new Undertale news. The Determination Symphony team finished their 2026 tour in Brisbane and said there may be \"one more very special announcement this year,\" so keep your eyes peeled! ✨",
+          "links": []
+        },
+        {
+          "headline": "📦 Heads up:",
+          "summary": "Fangamer's holiday shipping deadline is tomorrow, December 8 . Order by then if you want FedEx delivery before Christmas.",
+          "links": [
+            {
+              "label": "Read the newsletter",
+              "url": "https://toby.fangamer.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "💗 Deltarune — waiting room",
+      "items": [
+        {
+          "headline": "waiting room",
+          "summary": "No new Deltarune announcements today. The latest official word is still Toby Fox's Fall newsletter: Chapter 6 is coming in 2027, and work on Chapter 7 has started. Perfect time to cozy up and replay a favorite chapter. 🩷🩵",
+          "links": [
+            {
+              "label": "",
+              "url": "https://noisypixel.net/ace-attorney-re-2-stage-play-february-2027-turnabout-goodbyes/",
+              "has_preview_image": true,
+              "image": "https://noisypixel.net/wp-content/uploads/2026/11/ace-attorney.png"
+            },
+            {
+              "label": "View on X (@Gyakuten_capcom)",
+              "url": "https://x.com/Gyakuten_capcom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ Ace Attorney — on stage in 2027!",
+      "items": [
+        {
+          "headline": "on stage in 2027!",
+          "summary": "",
+          "links": []
+        },
+        {
+          "headline": "🎭 Ace Attorney Re:2 stage play.",
+          "summary": "In case you missed it: a new Ace Attorney stage play, Ace Attorney Re:2 (Reboot 2) , will run February 2–7, 2027 at Starlight Theater in Ueno, Tokyo. It's based on a case from the first Phoenix Wright game. The cast and ticket details will be shared over time.",
+          "links": []
+        },
+        {
+          "headline": "☕ Still going:",
+          "summary": "the 25th Anniversary café in Tokyo is open through January 11, and then it moves to Osaka (Jan 16 – Feb 7). The Capcom Winter Sale is also running on digital stores (on Steam until December 17).",
+          "links": []
+        }
+      ]
+    }
+  ],
+  "footer": [
+    "100% spoiler-free, always. 💛 With love, KayBayDaily 🦤🦜🕊️"
+  ],
+  "parse_notes": []
+}

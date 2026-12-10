@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-19",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Thu Nov 19, 2026",
+  "gmail_message_id": "1a1f67eefc921d3a",
+  "gmail_thread_id": "1a1f67eefc921d3a",
+  "sent_at_utc": "2026-11-20T01:07:56Z",
+  "sent_at_pacific": "2026-11-19T17:07:56-08:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily 🦤🦜🕊️",
+  "dateline": "Thursday, Nov 19, 2026 · Your cozy, spoiler-free fan news ✨",
+  "intro": "Hi friend! Tonight: the Determination Symphony heads back to Melbourne, Deltarune's countdown to Fangamer drop day keeps ticking, Feenie's sweater is officially out in the wild, and Persona drops a brand-new 30th anniversary illustration. 💛",
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "❤️ Undertale — Melbourne, round two! 🎻",
+      "items": [
+        {
+          "headline": "Melbourne, round two! 🎻",
+          "summary": "The Determination Symphony's second Melbourne show is Friday, Nov 20 at 8pm (Melbourne time) at the Plenary, Melbourne Convention & Exhibition Centre — and the tour says only a few tickets are left. They even posted a little music preview clip to get fans hyped. 🎶 Next up on the Australian leg: Sydney Nov 27 and Brisbane Dec 3 . Sad note for Brazilian fans: the team said they couldn't add Brazil dates this tour due to logistics, but sent lots of love. 💔🇧🇷",
+          "links": [
+            {
+              "label": "▶ View the preview on X",
+              "url": "https://x.com/i/status/2122869542083043779"
+            },
+            {
+              "label": "Tour info",
+              "url": "https://www.tegdainty.com/tour/undertale/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "💙 Deltarune — waiting room 🛋️",
+      "items": [
+        {
+          "headline": "waiting room 🛋️",
+          "summary": "No new official news today, so here's where things stand: Queen won Toby Fox's Chapter 6 sneak-peek vote (about 65%!), and her little one-minute scene is promised for the next newsletter — no date yet. Chapter 6 is still planned as a free update in 2027. 📅 Mark the calendar: Fangamer's Deltarune Black Friday drop is Nov 25 — just 6 days away (clip-on plushes set 2, a TV ita bag, a cardigan, and a Ralsei shirt). Reminder: those Roblox copies floating around are unofficial — the real game lives on Switch, PC and PlayStation. 🎮",
+          "links": [
+            {
+              "label": "Read about the vote (Nintendo Life)",
+              "url": "https://www.nintendolife.com/news/2026/11/deltarune-chapter-6-sneak-peek-video-vote-announced-pick-a-candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ Ace Attorney — Feenie's sweater is out! 🧶",
+      "items": [
+        {
+          "headline": "Feenie's sweater is out! 🧶",
+          "summary": "Fangamer's cozy Feenie sweater is now live as part of their Black Friday sale — their post calls it \"a much sweeter gift than a bottle of poison.\" 😄 Fangamer also has free US shipping going through Dec 1. Also: Capcom kicked off an early Black Friday sale on the Nintendo eShop (up to 85% off select titles) — worth peeking to see if any Ace Attorney collections are in it. And while we wait for 2027, here's the spoiler-free trailer for Dual Destinies VR , where you can literally shout \"OBJECTION!\" in VR. 🗣️",
+          "links": [
+            {
+              "label": "View Feenie on X",
+              "url": "https://x.com/Fangamer/status/2123100420495008151"
+            },
+            {
+              "label": "▶ Watch the VR trailer on YouTube",
+              "url": "https://www.youtube.com/watch?v=-674m8jJ0Ac"
+            },
+            {
+              "label": "Capcom eShop sale",
+              "url": "https://x.com/CapcomUSA_/status/2122849829806026840"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🎭 Persona — Joker joins the 30th gallery 🖼️",
+      "items": [
+        {
+          "headline": "Joker joins the 30th gallery 🖼️",
+          "summary": "The seventh illustration for the Persona 30th Anniversary Exhibition is out, and it features the Persona 5 protagonist ! 🃏 Plus, the Persona 4 Revival developers answered fan questions: battles were rebalanced from the ground up, harder difficulties will be about smart choices instead of just tougher enemies, dungeons get breakable objects with goodies inside, and a new \"Location Episodes\" feature lets you explore more of Inaba (you might even run into Aika at Hagakure Ramen 🍜). And Atlus Japan's Black Friday sale (P3 Reload up to 65% off) runs through Nov 30.",
+          "links": [
+            {
+              "label": "View the illustration on X",
+              "url": "https://x.com/Persona_Central/status/2123357712238907765"
+            },
+            {
+              "label": "Atlus sale post",
+              "url": "https://x.com/p_kouhou/status/2122880329988128911"
+            }
+          ]
+        },
+        {
+          "headline": "KayBayDaily 🦤🦜🕊️",
+          "summary": "always 100% spoiler-free",
+          "links": []
+        }
+      ]
+    }
+  ],
+  "footer": [
+    "Stay determined, and see you tomorrow! 💛"
+  ],
+  "parse_notes": []
+}

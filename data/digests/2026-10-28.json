@@ -1,0 +1,112 @@
+{
+  "date": "2026-10-28",
+  "subject": "KayBayDaily 🦤🦜🕊️ — Wed Oct 28, 2026",
+  "gmail_message_id": "1a184f0231f7b851",
+  "gmail_thread_id": "1a184f0231f7b851",
+  "sent_at_utc": "2026-10-28T23:54:52Z",
+  "sent_at_pacific": "2026-10-28T16:54:52-07:00",
+  "to": "bandorifan4@gmail.com",
+  "sample": false,
+  "source": "gmail_sent",
+  "title": "KayBayDaily",
+  "dateline": "Wednesday, October 28, 2026 · your spoiler-free fan news",
+  "intro": "Hi there! Halloween week is in full swing 🎃 Today has fresh DELTARUNE plush in Japan, shiny new Ace Attorney 25th goodies, a Persona hoodie situation, and the Undertale orchestra still touring the world. Let's go!",
+  "sections": [
+    {
+      "franchise": "Undertale",
+      "heading": "❤️ Undertale: the orchestra keeps touring",
+      "items": [
+        {
+          "headline": "the orchestra keeps touring",
+          "summary": "UNDERTALE: The Determination Symphony, the 25-piece orchestra tour curated by Toby Fox, is still hopping around the globe. Fans were sharing photos from the Kaohsiung, Taiwan stop this week, and others are counting down to Melbourne and Berlin. Next big US dates: Washington, DC on Sunday, Nov 1 at The Anthem, and Newark, NJ on Saturday, Nov 7 at NJPAC. Cosplay is encouraged, and there's exclusive tour merch at the venues ✨",
+          "links": [
+            {
+              "label": "🎻 Tour dates & tickets",
+              "url": "https://undertalesymphony.com"
+            },
+            {
+              "label": "View a fan's Kaohsiung post on X",
+              "url": "https://x.com/chaotic_ao/status/2115310382307033510"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Deltarune",
+      "heading": "💖 DELTARUNE: Fangamer Japan's spooky-season drop 🎃",
+      "items": [
+        {
+          "headline": "Fangamer Japan's spooky-season drop 🎃",
+          "summary": "Fangamer Japan opened sales today on four new DELTARUNE items: the Jackenstein plush (its pumpkin head comes off with a magnet, and the eyes glow softly in the dark!), a Nurse Ralsei hot/cold neck pillow , a Flowery doll pin , and a Flowery tapestry set . Previously announced plush and keychains plus the Japanese piano score books are now in regular sale too. (These are the Japan versions of the items Fangamer US launched yesterday.) Waiting-room note: there's no new Chapter 6 news today. The last official word is that Chapter 6 is planned for 2027, and fans on the Undertale wiki forums are crossing their fingers for a Halloween newsletter 👻",
+          "links": [
+            {
+              "label": "View on X (Fangamer Japan)",
+              "url": "https://x.com/i/status/2115265236563542472"
+            },
+            {
+              "label": "Famitsu article (Japanese)",
+              "url": "https://www.famitsu.com/article/202610/92229"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Ace Attorney",
+      "heading": "⚖️ Ace Attorney: 25th anniversary goodies + a Steam sale",
+      "items": [
+        {
+          "headline": "25th anniversary goodies + a Steam sale",
+          "summary": "Fangamer's Ace Attorney 25th Anniversary collection is out, and today they spotlighted the Psyche-Lock Necklace ($36). The collection also has a new Proto Badger clip-on plush ($16), a 25th anniversary poster ($24), plus preorders for a Steel Samurai plush and the commemorative anniversary jacket. Fangamer Japan says it will carry the 25th goods too. Sale alert 💸 The Ace Attorney Series Complete Pack is back on sale on Steam, up to 53% off for a limited time.",
+          "links": [
+            {
+              "label": "Shop the collection",
+              "url": "https://www.fangamer.com/collections/ace-attorney"
+            },
+            {
+              "label": "View on X (Fangamer)",
+              "url": "https://x.com/i/status/2115477441661575454"
+            },
+            {
+              "label": "Steam sale post on X",
+              "url": "https://x.com/i/status/2115205703572840583"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "franchise": "Persona",
+      "heading": "🌙 Persona: cozy hoodies, demos, and a collab tomorrow",
+      "items": [
+        {
+          "headline": "cozy hoodies, demos, and a collab tomorrow",
+          "summary": "ATLUS West revealed Teddie and Morgana All-Occasion Hoodies 🐻🐱 and teased that a Koromaru one is coming soon. They also announced Persona 4 Revival playable demos at TwitchCon San Diego (Booth #2405, Nov 13–15). The Persona 5 Royal × Seven Deadly Sins: Grand Cross mobile collab launches tomorrow, Oct 29 , and its launch trailer is out. In Japan, the 30th anniversary Persona Quiz runs Oct 31–Nov 1, and the P4 Revival soundtrack CD is up for preorder. P4 Revival arrives Feb 18, 2027 (Switch 2 on May 20, 2027).",
+          "links": []
+        },
+        {
+          "headline": "▶ Watch:",
+          "summary": "the official Shadow Trailer (moody and spoiler-free, mostly atmosphere and battles)",
+          "links": [
+            {
+              "label": "Shadow Trailer on YouTube",
+              "url": "https://www.youtube.com/watch?v=Bo-lYhPhDW0"
+            },
+            {
+              "label": "Hoodies on X",
+              "url": "https://x.com/i/status/2115488896502902948"
+            },
+            {
+              "label": "TwitchCon post on X",
+              "url": "https://x.com/i/status/2115519042513498373",
+              "preview_text": "Stay determined, and happy almost-Halloween! 🎃 — KayBayDaily 🦤🦜🕊️ 100% spoiler-free, always."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": [],
+  "parse_notes": []
+}
