@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-10",
+  "kind": "catchup",
+  "slug": "genshin-catchup",
+  "title": "Genshin Impact catch-up",
+  "dateline": "A spoiler-free sky-and-stars backfill",
+  "intro": "Banners, events, and version news from before the daily letters grew a fifth corner.",
+  "sections": [
+    {
+      "franchise": "Genshin Impact",
+      "heading": "✨ Genshin Impact",
+      "items": [
+        {
+          "headline": "The sky opens a fifth corner",
+          "summary": "Version news, events, and banners, with story quests left in the game.",
+          "links": [
+            {
+              "label": "Version notes",
+              "url": "https://example.com/genshin-version-notes"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -566,6 +566,95 @@ h1, h2, .section-title {
 
 .franchise-persona .kicker { color: var(--red); }
 
+/* Genshin: teal night sky, gold ribbon, seven element gems */
+
+.nav a.nav-gi { background: #0c3f46; color: #f6e7a8; border-color: #e8c56b; }
+
+.franchise-genshin {
+  --shot: #0b3c42;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(232, 197, 107, 0.18), transparent 28%),
+    linear-gradient(115deg, #04282e 0%, #0a3d46 48%, #071820 100%);
+  color: #f4fff6;
+  border-color: #e8c56b;
+  box-shadow: 7px 5px 0 #021418;
+}
+
+.franchise-genshin .mark { color: #e8c56b; background: #06343a; border-color: #e8c56b; }
+.franchise-genshin .kicker { color: #9fe7df; }
+.franchise-genshin h2 {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 4px 18px 4px 10px;
+  color: #fff8e4;
+  background: linear-gradient(100deg, #148f96 0%, #0c5c68 70%, #e8c56b 70%, #e8c56b 100%);
+  border: 3px solid #e8c56b;
+  box-shadow: 5px 3px 0 #021418;
+  transform: rotate(-2deg) skewX(-8deg);
+}
+.franchise-genshin .summary { color: #f4fff6; }
+.franchise-genshin a { color: #f6e7a8; }
+
+.gems { display: flex; gap: 6px; margin: 6px 0 0; }
+.gem {
+  width: 11px;
+  height: 11px;
+  transform: rotate(45deg);
+  border: 2px solid #fff6d4;
+  box-shadow: 2px 2px 0 #021418;
+}
+.gem-anemo { background: #5ee0c5; }
+.gem-geo { background: #e8c56b; }
+.gem-electro { background: #c07bff; }
+.gem-dendro { background: #8fe05a; }
+.gem-hydro { background: #4aa7ff; }
+.gem-pyro { background: #ff5a45; }
+.gem-cryo { background: #e8fbff; }
+
+.catchup-list { display: grid; gap: 12px; }
+.catchup-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  padding: 12px 14px;
+  text-decoration: none;
+  color: #f4fff6;
+  background: linear-gradient(115deg, #04282e, #0a3d46 60%, #12343a);
+  border: 4px solid #e8c56b;
+  box-shadow: 6px 6px 0 #021418;
+}
+.catchup-card strong {
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 1.35rem;
+}
+.catchup-card time { color: #9fe7df; font-weight: 700; }
+.catchup-sticker {
+  display: inline-block;
+  margin: 0 0 6px;
+  padding: 2px 8px;
+  background: #e8c56b;
+  color: #1a1200;
+  border: 3px solid #000;
+  box-shadow: 3px 3px 0 #021418;
+  font-family: "Pixelify Sans", sans-serif;
+  font-weight: 700;
+  transform: rotate(-2deg);
+}
+.letter-catchup { border-color: #e8c56b; }
+
+.portal-genshin { background: #06343a; color: #f6e7a8; border-color: #e8c56b; }
+.story-genshin .story-link { background: #06343a; border-color: #e8c56b; color: #f4fff6; }
+.hero-genshin { background: #06343a; color: #f4fff6; border-color: #e8c56b; }
+.hero-genshin h1 {
+  display: inline-block;
+  transform: rotate(-2deg) skewX(-6deg);
+  background: #0c5c68;
+  color: #fff8e4;
+  padding: 0 10px;
+  border: 3px solid #e8c56b;
+}
+
 /* Link cards */
 
 .links {
@@ -1078,7 +1167,7 @@ h1, h2, .section-title {
   .letter { padding: 26px 22px 10px; }
   .links { grid-template-columns: 1fr 1fr; }
   .recent-grid { grid-template-columns: 1fr 1fr; }
-  .portal-grid { grid-template-columns: repeat(4, 1fr); }
+  .portal-grid { grid-template-columns: repeat(auto-fit, minmax(148px, 1fr)); }
   .brand-sub { display: block; }
   .franchise:nth-of-type(odd) { transform: rotate(-0.25deg); }
   .franchise:nth-of-type(even) { transform: rotate(0.2deg); }

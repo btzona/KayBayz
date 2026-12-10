@@ -83,9 +83,33 @@ FRANCHISES = {
             "Social-link stories and late-game talk stay in the game."
         ),
     },
+    "Genshin Impact": {
+        "slug": "genshin-impact",
+        "css": "genshin",
+        "mark": "✨",
+        "mark_class": "mark-sky",
+        "nav": "✨ Genshin",
+        "nav_class": "nav-gi",
+        "blurb": (
+            "Sky-and-stars notes on banners, events, and version news. "
+            "Story quests stay in the game."
+        ),
+    },
 }
 
-FRANCHISE_ORDER = ["Undertale", "Deltarune", "Ace Attorney", "Persona"]
+FRANCHISE_ORDER = ["Undertale", "Deltarune", "Ace Attorney", "Persona", "Genshin Impact"]
+# Seven element colors, drawn as CSS gems. Names are labels, not official icons.
+ELEMENT_GEMS = [
+    ("anemo", "Anemo"),
+    ("geo", "Geo"),
+    ("electro", "Electro"),
+    ("dendro", "Dendro"),
+    ("hydro", "Hydro"),
+    ("pyro", "Pyro"),
+    ("cryo", "Cryo"),
+]
+SLUG_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
 
 # Days the export documented as quiet. Shown only while those files are absent.
 HISTORICAL_GAPS = {
@@ -446,7 +470,71 @@ def compact_mark(meta: dict) -> str:
         "Deltarune": "♠",
         "Ace Attorney": "⚖",
         "Persona": "◆",
+        "Genshin Impact": "✨",
     }.get(meta.get("name") or "", meta["mark"])
+
+
+def is_catchup(edition: dict) -> bool:
+    return edition.get("kind") == "catchup"
+
+
+def edition_slug(edition: dict) -> str:
+    slug = edition.get("_slug") or edition.get("date") or ""
+    return str(slug)
+
+
+def edition_rel(edition: dict) -> str:
+    return f"editions/{edition_slug(edition)}/index.html"
+
+
+def finalize_edition(data: dict, stem: str) -> list[str]:
+    """Attach _slug and return validation errors for one digest file."""
+    errors = []
+    label = f"{stem}.json"
+    kind = data.get("kind", None)
+    if kind not in (None, "catchup"):
+        errors.append(f"{label}: kind must be \"catchup\" when it is set")
+    if "title" in data and data.get("title") is not None and not isinstance(data.get("title"), str):
+        errors.append(f"{label}: title must be a string or null")
+    slug_field = data.get("slug", None)
+    if slug_field not in (None, "") and (
+        not isinstance(slug_field, str) or SLUG_RE.fullmatch(slug_field) is None
+    ):
+        errors.append(f"{label}: slug must be lowercase words separated by dashes")
+        slug_field = None
+    dated_name = DATE_RE.fullmatch(stem) is not None
+    if dated_name:
+        if data.get("date") != stem:
+            errors.append(f"{label}: date field must be {stem!r}")
+        try:
+            date.fromisoformat(stem)
+        except ValueError:
+            errors.append(f"{label}: invalid calendar date")
+        chosen = slug_field or stem
+    else:
+        if kind != "catchup":
+            errors.append(f"{label}: filename must be YYYY-MM-DD.json")
+        elif not SLUG_RE.fullmatch(stem):
+            errors.append(f"{label}: catch-up filename must be lowercase words and dashes")
+        raw_date = data.get("date")
+        if not isinstance(raw_date, str) or DATE_RE.fullmatch(raw_date) is None:
+            errors.append(f"{label}: catch-up needs a date field (YYYY-MM-DD)")
+        else:
+            try:
+                date.fromisoformat(raw_date)
+            except ValueError:
+                errors.append(f"{label}: invalid calendar date")
+        if isinstance(slug_field, str) and slug_field != stem:
+            errors.append(f"{label}: slug must match the filename")
+        chosen = slug_field or (stem if not dated_name else data.get("date"))
+        if kind == "catchup" and not slug_field and not dated_name:
+            # A non-date filename is the permalink when slug is omitted,
+            # so the catch-up does not collide with that day's letter.
+            chosen = stem
+        elif not slug_field:
+            chosen = data.get("date") or stem
+    data["_slug"] = chosen or stem
+    return errors
 
 
 def is_signoff(item: dict) -> bool:
@@ -474,12 +562,10 @@ def load_editions() -> list[dict]:
         sys.exit(f"No digests found in {DIGEST_DIR}")
     editions = []
     errors = []
-    seen = set()
+    seen_slugs = set()
+    seen_daily_dates = set()
     swapped_files = set()
     for path in files:
-        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", path.name):
-            errors.append(f"{path.name}: filename must be YYYY-MM-DD.json")
-            continue
         try:
             data = json.loads(path.read_text(encoding="utf-8-sig"))
         except json.JSONDecodeError as exc:
@@ -489,15 +575,16 @@ def load_editions() -> list[dict]:
             errors.append(f"{path.name}: top level must be an object")
             continue
         stem = path.stem
-        if data.get("date") != stem:
-            errors.append(f"{path.name}: date field must be {stem!r}")
-        try:
-            date.fromisoformat(stem)
-        except ValueError:
-            errors.append(f"{path.name}: invalid calendar date")
-        if stem in seen:
-            errors.append(f"{path.name}: duplicate date")
-        seen.add(stem)
+        errors.extend(finalize_edition(data, stem))
+        slug = data.get("_slug") or stem
+        if slug in seen_slugs:
+            errors.append(f"{path.name}: permalink '{slug}' is already used")
+        seen_slugs.add(slug)
+        if data.get("kind") != "catchup":
+            day = data.get("date")
+            if day in seen_daily_dates:
+                errors.append(f"{path.name}: duplicate date")
+            seen_daily_dates.add(day)
         sections = data.get("sections")
         if not isinstance(sections, list) or not sections:
             errors.append(f"{path.name}: sections must be a non-empty list")
@@ -506,8 +593,14 @@ def load_editions() -> list[dict]:
             if not isinstance(section, dict):
                 errors.append(f"{path.name}: section {index} must be an object")
                 continue
-            if not isinstance(section.get("franchise"), str) or not section["franchise"].strip():
+            franchise = section.get("franchise")
+            if not isinstance(franchise, str) or not franchise.strip():
                 errors.append(f"{path.name}: section {index} needs a franchise")
+            elif franchise not in FRANCHISES:
+                errors.append(
+                    f"{path.name}: unknown franchise {franchise!r} "
+                    f"(expected {', '.join(FRANCHISE_ORDER)})"
+                )
             items = section.get("items")
             if not isinstance(items, list):
                 errors.append(f"{path.name}: section {index} items must be a list")
@@ -546,7 +639,7 @@ def load_editions() -> list[dict]:
     if errors:
         print("\n".join(errors), file=sys.stderr)
         sys.exit(1)
-    editions.sort(key=lambda item: item["date"])
+    editions.sort(key=lambda item: (item.get("date") or "", 1 if is_catchup(item) else 0, edition_slug(item)))
     return editions
 
 
@@ -633,7 +726,7 @@ def render_footer(depth: int) -> str:
       <li class="badge badge-pink">NO<br>SPOILERS</li>
       <li class="badge">🦤🦜🕊️</li>
       <li class="badge badge-red">FAN<br>ZINE</li>
-      <li class="badge badge-paper">4<br>GAMES</li>
+      <li class="badge badge-paper">5<br>GAMES</li>
     </ul>
     <p class="legal">Unofficial fan news. Not affiliated with Toby Fox, Capcom, or Atlus. All trademarks belong to their owners.</p>
     <p>Preview images belong to their owners and are shown linked to the original source.</p>
@@ -746,6 +839,12 @@ def render_sections(edition: dict) -> str:
                 )
         elif meta["css"] == "ace":
             kicker = '<p class="kicker">⚖️ Ace Attorney</p>'
+        elif meta["css"] == "genshin":
+            gems = "".join(
+                f'<span class="gem gem-{esc(key)}" title="{esc(label)}"></span>'
+                for key, label in ELEMENT_GEMS
+            )
+            suits = f'<p class="gems" aria-label="Seven elements">{gems}</p>'
         parts.append(
             f'<section class="franchise franchise-{esc(meta["css"])}" id="{esc(anchor)}">'
             f"<header class=\"franchise-head\">{mark}"
@@ -789,19 +888,39 @@ def render_letter(edition: dict, depth: int, *, permalink: str | None) -> str:
         )
     feet = "".join(f"<p>{esc(line)}</p>" for line in footer_lines(edition))
     dateline = collapse(edition.get("dateline")) or pretty_date(edition["date"])
+    custom_title = (
+        collapse(edition.get("title"))
+        if is_catchup(edition) and isinstance(edition.get("title"), str)
+        else ""
+    )
+    if custom_title:
+        h1 = f"<h1>{esc(custom_title)}</h1>"
+        when = pretty_date(edition["date"])
+        if dateline and dateline != when:
+            dateline = f"{when} — {dateline}"
+        else:
+            dateline = when
+    else:
+        h1 = (
+            f'<h1><time datetime="{esc(edition["date"])}">'
+            f"{esc(pretty_date(edition['date']))}</time></h1>"
+        )
+    sticker = '<p class="catchup-sticker">Catch-up</p>' if is_catchup(edition) else ""
+    letter_class = "letter letter-catchup" if is_catchup(edition) else "letter"
     share = ""
     if permalink:
         share = f'<a class="email-link" href="{esc(permalink)}">Permalink</a>'
     tools = ""
     if share or email_html:
         tools = f"<div>{share} {email_html}</div>"
-    return f"""<article class="letter">
+    return f"""<article class="{letter_class}">
   <span class="tape" aria-hidden="true"></span>
   <span class="tape tape-right" aria-hidden="true"></span>
   <div class="letter-top">
     <div>
       <p class="eyebrow">KayBayDaily 🦤🦜🕊️</p>
-      <h1><time datetime="{esc(edition['date'])}">{esc(pretty_date(edition['date']))}</time></h1>
+      {sticker}
+      {h1}
       <p class="dateline">{esc(dateline)}</p>
     </div>
     <p class="stamp">Spoiler<br>free</p>
@@ -839,7 +958,7 @@ def render_recent(editions: list[dict], depth: int) -> str:
             for meta, headline in lead_lines(edition)
         )
         cards.append(
-            f'<a class="recent-card" href="{esc(href(depth, "editions/" + edition["date"] + "/index.html"))}">'
+            f'<a class="recent-card" href="{esc(href(depth, edition_rel(edition)))}">'
             f'<time datetime="{esc(edition["date"])}">{esc(short_date(edition["date"]))}</time>'
             f"<ul>{lines}</ul><span class=\"open-chip\">Open letter ↗</span></a>"
         )
@@ -889,7 +1008,7 @@ def render_story(edition: dict, section: dict, item: dict, depth: int) -> str:
         body = ""
     blurb = excerpt(body) if body else ""
     blurb_html = f"<p>{esc(blurb)}</p>" if blurb else ""
-    url = href(depth, f"editions/{edition['date']}/index.html") + f"#{meta['slug']}"
+    url = href(depth, edition_rel(edition)) + f"#{meta['slug']}"
     return (
         f'<article class="story story-{esc(meta["css"])}" data-franchise="{esc(meta["name"])}" '
         f'data-search="{esc(story_search(edition, section, item))}">'
@@ -911,11 +1030,30 @@ def collect_stories(edition: dict) -> list[tuple[dict, dict]]:
     return found
 
 
+def render_catchups(editions: list[dict], depth: int) -> str:
+    cards = []
+    for edition in reversed([item for item in editions if is_catchup(item)]):
+        title = collapse(edition.get("title")) if isinstance(edition.get("title"), str) else ""
+        if not title:
+            title = "Catch-up letter"
+        cards.append(
+            f'<a class="catchup-card" href="{esc(href(depth, edition_rel(edition)))}">'
+            f'<span class="catchup-sticker">Catch-up</span>'
+            f"<strong>{esc(title)}</strong>"
+            f'<time datetime="{esc(edition["date"])}">{esc(pretty_date(edition["date"]))}</time>'
+            f'<span class="open-chip">Open letter ↗</span></a>'
+        )
+    if not cards:
+        return ""
+    return f'<h2 class="section-title">Catch-up</h2><div class="catchup-list">{"".join(cards)}</div>'
+
+
 def render_home(editions: list[dict], counts: dict[str, int]) -> str:
-    latest = editions[-1]
-    earlier = list(reversed(editions[:-1]))[:6]
+    dailies = [item for item in editions if not is_catchup(item)]
+    latest = dailies[-1] if dailies else editions[-1]
+    earlier = list(reversed([item for item in dailies if item is not latest]))[:6]
     first = date.fromisoformat(editions[0]["date"])
-    last = date.fromisoformat(latest["date"])
+    last = date.fromisoformat(editions[-1]["date"])
     span = f"{MONTHS[first.month][:3]} {first.day} – {MONTHS[last.month][:3]} {last.day}, {last.year}"
     body = f"""<div class="wrap">
   <div class="zine-top">
@@ -923,8 +1061,9 @@ def render_home(editions: list[dict], counts: dict[str, int]) -> str:
     <p class="mood-tag">Today's mood: <span id="mood-name">letter day</span></p>
   </div>
   <p class="hello"><strong>{len(editions)} letters</strong> in the zine, {esc(span)}. The newest one is taped open. Spoilers stay outside.</p>
-  {render_letter(latest, 0, permalink=href(0, "editions/" + latest["date"] + "/index.html"))}
-  <h2 class="section-title">Four corners of the nest</h2>
+  {render_catchups(editions, 0)}
+  {render_letter(latest, 0, permalink=href(0, edition_rel(latest)))}
+  <h2 class="section-title">The games</h2>
   {render_portals(counts, 0)}
   <h2 class="section-title">Recent letters</h2>
   {render_recent(earlier, 0)}
@@ -932,7 +1071,7 @@ def render_home(editions: list[dict], counts: dict[str, int]) -> str:
 </div>"""
     description = (
         f"KayBayZ keeps every KayBayDaily letter: spoiler-free fan news for Undertale, "
-        f"Deltarune, Ace Attorney, and Persona. Latest letter: {pretty_date(latest['date'])}."
+        f"Deltarune, Ace Attorney, Persona, and Genshin Impact. Latest letter: {pretty_date(latest['date'])}."
     )
     return page(
         title="KayBayZ · spoiler-free fan news",
@@ -949,14 +1088,14 @@ def render_edition_page(edition: dict, newer: dict | None, older: dict | None) -
     pager = ['<nav class="pager" aria-label="Adjacent letters">']
     if older:
         pager.append(
-            f'<a href="{esc(href(depth, "editions/" + older["date"] + "/index.html"))}">'
+            f'<a href="{esc(href(depth, edition_rel(older)))}">'
             f"<span>Older</span>{esc(short_date(older['date']))}</a>"
         )
     else:
         pager.append("<span></span>")
     if newer:
         pager.append(
-            f'<a class="next" href="{esc(href(depth, "editions/" + newer["date"] + "/index.html"))}">'
+            f'<a class="next" href="{esc(href(depth, edition_rel(newer)))}">'
             f"<span>Newer</span>{esc(short_date(newer['date']))}</a>"
         )
     else:
@@ -971,11 +1110,14 @@ def render_edition_page(edition: dict, newer: dict | None, older: dict | None) -
     description = " · ".join(leads) if leads else pretty_date(edition["date"])
     if len(description) > 180:
         description = description[:177].rsplit(" ", 1)[0] + "…"
+    page_title = pretty_date(edition["date"])
+    if is_catchup(edition) and isinstance(edition.get("title"), str) and collapse(edition["title"]):
+        page_title = collapse(edition["title"])
     return page(
-        title=f"{pretty_date(edition['date'])} · KayBayZ",
+        title=f"{page_title} · KayBayZ",
         description=description,
         depth=depth,
-        canonical=f"{SITE}/editions/{edition['date']}/",
+        canonical=f"{SITE}/editions/{edition_slug(edition)}/",
         current="",
         body=body,
     )
@@ -1020,8 +1162,19 @@ def calendar_month(year: int, month: int, by_date: dict[str, dict], latest: str,
     return "".join(cells)
 
 
+def editions_by_date(editions: list[dict]) -> dict[str, list[dict]]:
+    grouped: dict[str, list[dict]] = {}
+    for edition in editions:
+        grouped.setdefault(edition["date"], []).append(edition)
+    return grouped
+
+
 def render_archive(editions: list[dict]) -> str:
-    by_date = {edition["date"]: edition for edition in editions}
+    grouped = editions_by_date(editions)
+    by_date = {}
+    for day, items in grouped.items():
+        daily = [item for item in items if not is_catchup(item)]
+        by_date[day] = daily[0] if daily else items[0]
     first = editions[0]["date"]
     last = editions[-1]["date"]
     start = date.fromisoformat(first)
@@ -1045,24 +1198,36 @@ def render_archive(editions: list[dict]) -> str:
         jumps.append(
             f'<a href="#month-{iso_prefix}">{esc(MONTHS[month][:3])}</a>'
         )
-        day_editions = [edition for edition in reversed(editions) if edition["date"].startswith(iso_prefix)]
+        day_keys = sorted(
+            (day for day in grouped if day.startswith(iso_prefix + "-")),
+            reverse=True,
+        )
         groups = []
-        for edition in day_editions:
-            stories = collect_stories(edition)
-            total_stories += len(stories)
-            cards = "".join(render_story(edition, section, item, depth) for section, item in stories)
-            draft = '<span class="draft-pill">Draft</span>' if is_unsent(edition) else ""
-            email = ""
-            if (EMAIL_DIR / f"{edition['date']}.html").exists():
-                email = (
-                    f'<a class="email-link" href="{esc(href(depth, "emails/" + edition["date"] + ".html"))}">'
-                    "Original email</a>"
+        for day in day_keys:
+            edition_blocks = []
+            for edition in grouped[day]:
+                stories = collect_stories(edition)
+                total_stories += len(stories)
+                cards = "".join(render_story(edition, section, item, depth) for section, item in stories)
+                draft = '<span class="draft-pill">Draft</span>' if is_unsent(edition) else ""
+                catch = '<span class="catchup-sticker">Catch-up</span>' if is_catchup(edition) else ""
+                email = ""
+                if (EMAIL_DIR / f"{edition['date']}.html").exists():
+                    email = (
+                        f'<a class="email-link" href="{esc(href(depth, "emails/" + edition["date"] + ".html"))}">'
+                        "Original email</a>"
+                    )
+                label = pretty_date(edition["date"])
+                if is_catchup(edition) and isinstance(edition.get("title"), str) and collapse(edition["title"]):
+                    label = collapse(edition["title"])
+                edition_blocks.append(
+                    f'<div class="day-edition">'
+                    f'<div class="day-head"><h3><a href="{esc(href(depth, edition_rel(edition)))}">'
+                    f"{esc(label)}</a></h3><div>{catch}{draft}{email}</div></div>"
+                    f"{cards}</div>"
                 )
             groups.append(
-                f'<div class="day-group" id="day-{esc(edition["date"])}">'
-                f'<div class="day-head"><h3><a href="{esc(href(depth, "editions/" + edition["date"] + "/index.html"))}">'
-                f'{esc(pretty_date(edition["date"]))}</a></h3><div>{draft}{email}</div></div>'
-                f"{cards}</div>"
+                f'<div class="day-group" id="day-{esc(day)}">{"".join(edition_blocks)}</div>'
             )
         gap_note = ""
         if (year, month) == (2026, 10) and any(day not in by_date for day in HISTORICAL_GAPS):
@@ -1110,7 +1275,7 @@ def render_archive(editions: list[dict]) -> str:
 </div>"""
     return page(
         title="Archive · KayBayZ",
-        description="Browse every KayBayDaily letter by month, search headlines and summaries, or filter by Undertale, Deltarune, Ace Attorney, or Persona.",
+        description="Browse every KayBayDaily letter by month, search headlines and summaries, or filter by Undertale, Deltarune, Ace Attorney, Persona, or Genshin Impact.",
         depth=1,
         canonical=SITE + "/archive/",
         current="archive",
@@ -1135,7 +1300,7 @@ def render_franchise(name: str, editions: list[dict]) -> str:
             continue
         key = edition["date"][:7]
         grouped.setdefault(key, []).append(
-            f'<div class="day-group"><div class="day-head"><h3><a href="{esc(href(depth, "editions/" + edition["date"] + "/index.html"))}">'
+            f'<div class="day-group"><div class="day-head"><h3><a href="{esc(href(depth, edition_rel(edition)))}">'
             f'{esc(pretty_date(edition["date"]))}</a></h3></div>{"".join(cards)}</div>'
         )
     blocks = []
@@ -1243,7 +1408,7 @@ def write_sitemap(editions: list[dict]) -> None:
     for meta in FRANCHISES.values():
         urls.append(f"{SITE}/franchises/{meta['slug']}/")
     for edition in editions:
-        urls.append(f"{SITE}/editions/{edition['date']}/")
+        urls.append(f"{SITE}/editions/{edition_slug(edition)}/")
     body = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for url in urls:
         body.append(f"<url><loc>{esc(url)}</loc></url>")
@@ -1268,6 +1433,18 @@ def self_test() -> None:
     assert youtube_id("https://youtu.be/IiK7fCz6mu4") == "IiK7fCz6mu4"
     assert youtube_id("https://www.youtube.com/watch?v=M269YjGSuNc") == "M269YjGSuNc"
     assert youtube_thumb("https://youtu.be/IiK7fCz6mu4") == "https://i.ytimg.com/vi/IiK7fCz6mu4/hqdefault.jpg"
+    assert "Genshin Impact" in FRANCHISES
+    plain = {"date": "2026-12-10", "sections": []}
+    assert finalize_edition(plain, "2026-12-10") == []
+    assert plain["_slug"] == "2026-12-10"
+    catch = {"date": "2026-12-10", "kind": "catchup", "sections": []}
+    assert finalize_edition(catch, "genshin-catchup") == []
+    assert catch["_slug"] == "genshin-catchup"
+    named = {"date": "2026-12-10", "kind": "catchup", "slug": "genshin-catchup", "sections": []}
+    assert finalize_edition(named, "2026-12-10") == []
+    assert named["_slug"] == "genshin-catchup"
+    bad = {"date": "2026-12-10", "kind": "weekly", "sections": []}
+    assert any("kind" in message for message in finalize_edition(bad, "2026-12-10"))
     cleaned = clean_intro(
         "ACE ATTORNEY PERSONA DELTARUNE UNDERTALE FOOTER Happy Saturday! The café is open."
     )
@@ -1300,7 +1477,7 @@ def verify(editions: list[dict]) -> None:
     for edition in editions:
         if edition["date"] not in archive:
             errors.append(f"archive missing {edition['date']}")
-        page_path = OUT / "editions" / edition["date"] / "index.html"
+        page_path = OUT / "editions" / edition_slug(edition) / "index.html"
         if not page_path.exists():
             errors.append(f"missing edition page {edition['date']}")
         email_src = EMAIL_DIR / f"{edition['date']}.html"
@@ -1351,7 +1528,7 @@ def build() -> None:
     for index, edition in enumerate(editions):
         older = editions[index - 1] if index else None
         newer = editions[index + 1] if index + 1 < len(editions) else None
-        folder = OUT / "editions" / edition["date"]
+        folder = OUT / "editions" / edition_slug(edition)
         folder.mkdir(parents=True)
         (folder / "index.html").write_text(render_edition_page(edition, newer, older), encoding="utf-8")
     archive_dir = OUT / "archive"

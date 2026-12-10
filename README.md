@@ -66,9 +66,9 @@ Required:
 
 | Field | Notes |
 | --- | --- |
-| `date` | `YYYY-MM-DD`. Must match the filename. |
+| `date` | `YYYY-MM-DD`. Must match the filename for a daily letter. |
 | `sections` | Non-empty array. One object per franchise block, in the order they should appear. |
-| `sections[].franchise` | `Undertale`, `Deltarune`, `Ace Attorney`, or `Persona`. |
+| `sections[].franchise` | `Undertale`, `Deltarune`, `Ace Attorney`, `Persona`, or `Genshin Impact`. |
 | `sections[].items` | Array of stories. May be empty. |
 | `items[].headline` | String or `null`. A null headline uses the first sentence of `summary`. |
 | `items[].summary` | String. May be empty when the headline stands alone. |
@@ -79,7 +79,9 @@ Optional, and preserved when you include them:
 
 | Field | Notes |
 | --- | --- |
-| `subject`, `title`, `dateline`, `intro` | Shown on the letter. `intro` may be `null`. |
+| `subject`, `title`, `dateline`, `intro` | Shown on the letter. `intro` may be `null`. On a catch-up, `title` becomes the page heading. |
+| `kind` | Set to `"catchup"` for a backfill edition. Leave it off for a normal daily letter. |
+| `slug` | Permalink segment under `/editions/`. Lowercase words and dashes. If omitted, a daily file uses its date. A catch-up file that is not named `YYYY-MM-DD.json` uses its filename, so it does not replace that day's letter. |
 | `footer` | Array of closing lines, or one string. |
 | `links[].label` | Card title. A leading `▶` or `Read more:` is tidied. |
 | `links[].original_url` | Kept for the archive. The site links to `url`, so Gmail `google.com/url?q=` wrappers stay out of the pages. |

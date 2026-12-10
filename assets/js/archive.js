@@ -15,7 +15,8 @@
     undertale: "Undertale",
     deltarune: "Deltarune",
     "ace-attorney": "Ace Attorney",
-    persona: "Persona"
+    persona: "Persona",
+    "genshin-impact": "Genshin Impact"
   };
 
   var franchise = "all";
