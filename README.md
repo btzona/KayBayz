@@ -104,6 +104,20 @@ The import covers September 24 through December 9, 2026: 71 editions.
 - November 25 stored some captions in `url` and the real address in `label`. The file is unchanged. The generator uses whichever field is an `http(s)` URL.
 - `archive/emails/` holds the original HTML for every edition, including the October 3 draft. Those files are the export, unchanged. The published copies under the site add `<meta charset="utf-8">` when a fragment has no charset, so punctuation and emoji stay readable. `archive/EXPORT-NOTES.txt` is the export's own note about parse quirks.
 
+## Look
+
+The pages are a dark pixel fan-zine: Press Start 2P and Pixelify Sans for the loud bits, Atkinson Hyperlegible for reading, chunky CSS borders, washi-tape scraps, and a dialogue-box line. Each franchise has its own mini-theme made of CSS and Unicode (yellow stars, card suits, a NEWS! shout, a red date block). No game logos, sprites, or ripped fonts.
+
+## Preview images
+
+Link cards hotlink a preview. They are not downloaded into this repo.
+
+- YouTube links use `https://i.ytimg.com/vi/<id>/hqdefault.jpg`.
+- Other pages use the destination's `og:image` or `twitter:image`, found at build time and remembered in `data/previews.json` so the next build does not fetch them again.
+- X posts stay text cards with the digest's `preview_text` and an X button. X blocks casual image scraping, and the cards do not load X's embed scripts.
+
+A broken image falls back to a colored block. The caption says which site the picture came from. Commit `data/previews.json` after adding an edition so the cache travels with the JSON.
+
 ## Pages
 
 The workflow `.github/workflows/pages.yml` builds `_site/` on every push to `main` and deploys it with `actions/deploy-pages`.

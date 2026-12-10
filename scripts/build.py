@@ -16,24 +16,31 @@ import json
 import re
 import shutil
 import sys
-from datetime import date, datetime
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import date
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.error import URLError
+from urllib.parse import parse_qs, urljoin, urlparse
+from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
 DIGEST_DIR = ROOT / "data" / "digests"
 EMAIL_DIR = ROOT / "archive" / "emails"
 ASSET_DIR = ROOT / "assets"
 OUT = ROOT / "_site"
+PREVIEW_PATH = ROOT / "data" / "previews.json"
 SITE = "https://btzona.github.io/KayBayz"
+ISSUES = "https://github.com/btzona/KayBayz/issues"
+PREVIEW_IMAGES: dict[str, str | None] = {}
+LINK_STATS = {"youtube": 0, "og": 0, "x": 0, "plain": 0}
 
 FRANCHISES = {
     "Undertale": {
         "slug": "undertale",
         "css": "undertale",
-        "mark": "♥",
-        "mark_class": "mark-heart",
-        "nav": "♥ Undertale",
+        "mark": "★",
+        "mark_class": "mark-star",
+        "nav": "★ Undertale",
         "nav_class": "nav-ut",
         "blurb": (
             "Heart-stamped notes on concerts, museum plans, vinyl, and merch. "
@@ -43,9 +50,9 @@ FRANCHISES = {
     "Deltarune": {
         "slug": "deltarune",
         "css": "deltarune",
-        "mark": "★",
-        "mark_class": "mark-star",
-        "nav": "★ Deltarune",
+        "mark": "♠",
+        "mark_class": "mark-suit",
+        "nav": "♠ Deltarune",
         "nav_class": "nav-dr",
         "blurb": (
             "Star-marked waiting-room updates: chapter progress that has actually been said out loud, "
@@ -55,9 +62,9 @@ FRANCHISES = {
     "Ace Attorney": {
         "slug": "ace-attorney",
         "css": "ace",
-        "mark": "Objection!",
-        "mark_class": "mark-bubble",
-        "nav": "Objection!",
+        "mark": "NEWS!",
+        "mark_class": "mark-shout",
+        "nav": "⚖️ Ace",
         "nav_class": "nav-aa",
         "blurb": (
             "Courtroom-desk news: anniversaries, cafés, stage shows, and release announcements. "
@@ -67,9 +74,9 @@ FRANCHISES = {
     "Persona": {
         "slug": "persona",
         "css": "persona",
-        "mark": "🌙",
-        "mark_class": "mark-moon",
-        "nav": "🌙 Persona",
+        "mark": "◆",
+        "mark_class": "mark-gem",
+        "nav": "◆ Persona",
         "nav_class": "nav-pe",
         "blurb": (
             "Moonlit notes on concerts, collabs, and what has been confirmed. "
@@ -263,9 +270,154 @@ def link_kind(url: str) -> str:
 
 def host_label(url: str) -> str:
     host = urlparse(url).netloc.lower().removeprefix("www.")
-    if host == "youtu.be":
+    if host == "youtu.be" or host.endswith("youtube.com"):
         return "youtube.com"
     return host or "Link"
+
+
+def youtube_id(url: str) -> str | None:
+    parsed = urlparse(url)
+    host = parsed.netloc.lower().removeprefix("www.")
+    vid = ""
+    if host == "youtu.be":
+        vid = parsed.path.strip("/").split("/")[0]
+    elif host.endswith("youtube.com") or host.endswith("youtube-nocookie.com"):
+        query = parse_qs(parsed.query)
+        if query.get("v"):
+            vid = query["v"][0]
+        else:
+            parts = [part for part in parsed.path.split("/") if part]
+            if len(parts) >= 2 and parts[0] in {"embed", "shorts", "live", "v"}:
+                vid = parts[1]
+    vid = re.split(r"[^0-9A-Za-z_-]", vid or "", maxsplit=1)[0]
+    if re.fullmatch(r"[0-9A-Za-z_-]{6,}", vid or ""):
+        return vid
+    return None
+
+
+def youtube_thumb(url: str) -> str | None:
+    video = youtube_id(url)
+    if not video:
+        return None
+    return f"https://i.ytimg.com/vi/{video}/hqdefault.jpg"
+
+
+META_IMAGE = re.compile(
+    r"(?:property|name)\s*=\s*['\"](?:og:image(?::secure_url)?|twitter:image(?::src)?)['\"]",
+    re.IGNORECASE,
+)
+META_CONTENT = re.compile(r"content\s*=\s*['\"]([^'\"]+)['\"]", re.IGNORECASE)
+
+
+def og_image_from_html(page_url: str, raw: bytes) -> str | None:
+    text = raw.decode("utf-8", errors="replace")
+    head = text.split("</head>", 1)[0]
+    for tag in re.findall(r"<meta\b[^>]*>", head, flags=re.IGNORECASE):
+        if not META_IMAGE.search(tag):
+            continue
+        match = META_CONTENT.search(tag)
+        if not match:
+            continue
+        image = urljoin(page_url, html.unescape(match.group(1)).strip())
+        if safe_url(image):
+            return image
+    return None
+
+
+def fetch_og_image(url: str) -> str | None:
+    request = Request(
+        url,
+        headers={
+            "User-Agent": (
+                "Mozilla/5.0 (compatible; KayBayZArchive/1.0; +https://github.com/btzona/KayBayz)"
+            ),
+            "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8",
+        },
+    )
+    try:
+        with urlopen(request, timeout=8) as response:
+            final = response.geturl()
+            ctype = (response.headers.get("Content-Type") or "").lower()
+            if ctype.startswith("image/") and safe_url(final):
+                return final
+            raw = response.read(180_000)
+    except (URLError, TimeoutError, OSError, ValueError):
+        return None
+    return og_image_from_html(url, raw)
+
+
+def load_preview_cache() -> dict[str, str | None]:
+    if not PREVIEW_PATH.exists():
+        return {}
+    try:
+        data = json.loads(PREVIEW_PATH.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return {}
+    entries = data.get("entries") if isinstance(data, dict) else None
+    if not isinstance(entries, dict):
+        return {}
+    cache = {}
+    for key, value in entries.items():
+        if not isinstance(key, str):
+            continue
+        if isinstance(value, dict):
+            image = value.get("image")
+            cache[key] = image if isinstance(image, str) and safe_url(image) else None
+        elif isinstance(value, str) and safe_url(value):
+            cache[key] = value
+        elif value is None:
+            cache[key] = None
+    return cache
+
+
+def save_preview_cache(cache: dict[str, str | None]) -> None:
+    entries = {url: image for url, image in sorted(cache.items())}
+    payload = {
+        "note": "Hotlinked og:image / twitter:image URLs for digest links. Image files are not stored here.",
+        "entries": entries,
+    }
+    PREVIEW_PATH.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def collect_web_urls(editions: list[dict]) -> list[str]:
+    found = set()
+    for edition in editions:
+        for section in edition.get("sections") or []:
+            if not isinstance(section, dict):
+                continue
+            for item in section.get("items") or []:
+                if not isinstance(item, dict):
+                    continue
+                for link in item.get("links") or []:
+                    if not isinstance(link, dict):
+                        continue
+                    url = safe_url(link.get("url"))
+                    if not url or link_kind(url) != "web":
+                        continue
+                    found.add(url)
+    return sorted(found)
+
+
+def refresh_previews(editions: list[dict]) -> None:
+    global PREVIEW_IMAGES
+    cache = load_preview_cache()
+    needed = [url for url in collect_web_urls(editions) if url not in cache]
+    print(f"Preview cache: {len(cache)} stored, {len(needed)} to fetch")
+    if needed:
+        done = 0
+        with ThreadPoolExecutor(max_workers=12) as pool:
+            futures = {pool.submit(fetch_og_image, url): url for url in needed}
+            for future in as_completed(futures):
+                url = futures[future]
+                try:
+                    cache[url] = future.result()
+                except Exception:
+                    cache[url] = None
+                done += 1
+                if done % 40 == 0 or done == len(needed):
+                    print(f"  fetched {done}/{len(needed)}")
+        save_preview_cache(cache)
+    PREVIEW_IMAGES = cache
 
 
 def clean_label(label) -> str:
@@ -289,9 +441,12 @@ def visible_heading(heading: str, name: str) -> str:
 
 
 def compact_mark(meta: dict) -> str:
-    if meta.get("name") == "Ace Attorney":
-        return "💬"
-    return meta["mark"]
+    return {
+        "Undertale": "★",
+        "Deltarune": "♠",
+        "Ace Attorney": "⚖",
+        "Persona": "◆",
+    }.get(meta.get("name") or "", meta["mark"])
 
 
 def is_signoff(item: dict) -> bool:
@@ -395,9 +550,15 @@ def load_editions() -> list[dict]:
     return editions
 
 
+FONT_HREF = (
+    "https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400"
+    "&amp;family=Pixelify+Sans:wght@500;700&amp;family=Press+Start+2P&amp;display=swap"
+)
+
+
 def page(*, title: str, description: str, depth: int, canonical: str, current: str, body: str, script: str = "") -> str:
     root = "../" * depth
-    script_tag = f'\n<script src="{esc(script)}" defer></script>' if script else ""
+    extra = f'\n<script src="{esc(script)}" defer></script>' if script else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -405,7 +566,7 @@ def page(*, title: str, description: str, depth: int, canonical: str, current: s
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
-<meta name="theme-color" content="#fff4ea">
+<meta name="theme-color" content="#120814">
 <link rel="canonical" href="{esc(canonical)}">
 <link rel="icon" href="{esc(root)}favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="{esc(title)}">
@@ -414,17 +575,18 @@ def page(*, title: str, description: str, depth: int, canonical: str, current: s
 <meta property="og:url" content="{esc(canonical)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&amp;family=Nunito:wght@500;700;800&amp;display=swap" rel="stylesheet">
+<link href="{FONT_HREF}" rel="stylesheet">
 <link rel="stylesheet" href="{esc(root)}css/site.css">
 </head>
 <body>
+<div class="scan" aria-hidden="true"></div>
 <a class="skip" href="#content">Skip to content</a>
 {render_header(depth, current)}
 <main id="content">
 {body}
 </main>
 {render_footer(depth)}
-{script_tag}
+<script src="{esc(root)}js/site.js" defer></script>{extra}
 </body>
 </html>
 """
@@ -452,7 +614,7 @@ def render_header(depth: int, current: str) -> str:
     <div class="header-row">
       <a class="brand-link" href="{esc(home)}">
         <span class="flock" aria-hidden="true"><span class="orb orb-a">🦤</span><span class="orb orb-b">🦜</span><span class="orb orb-c">🕊️</span></span>
-        <span class="brand-text"><span class="brand-name">KayBayZ</span><span class="brand-sub">the KayBayDaily nest</span></span>
+        <span class="brand-text"><span class="brand-name">KayBayZ</span><span class="brand-sub">fan zine · spoiler-free</span></span>
       </a>
       <p class="spoiler-note">Spoiler-free zone — news, merch, events, and release dates only.</p>
     </div>
@@ -466,9 +628,17 @@ def render_header(depth: int, current: str) -> str:
 def render_footer(depth: int) -> str:
     return f"""<footer class="site-footer">
   <div class="wrap">
-    <p class="birds-end" aria-hidden="true">🦤 🦜 🕊️</p>
+    <ul class="badges" aria-label="Fan badges">
+      <li class="badge">KAY<br>BAYZ</li>
+      <li class="badge badge-pink">NO<br>SPOILERS</li>
+      <li class="badge">🦤🦜🕊️</li>
+      <li class="badge badge-red">FAN<br>ZINE</li>
+      <li class="badge badge-paper">4<br>GAMES</li>
+    </ul>
     <p class="legal">Unofficial fan news. Not affiliated with Toby Fox, Capcom, or Atlus. All trademarks belong to their owners.</p>
-    <p>KayBayZ keeps every KayBayDaily letter in one cozy nest. <a href="{esc(href(depth, 'archive/index.html'))}">Browse the archive</a>.</p>
+    <p>Preview images belong to their owners and are shown linked to the original source.</p>
+    <p>See something that should come down? <a href="{esc(ISSUES)}">Open an issue on the GitHub repo</a>.</p>
+    <p>KayBayZ keeps every KayBayDaily letter. <a href="{esc(href(depth, 'archive/index.html'))}">Browse the archive</a>.</p>
   </div>
 </footer>"""
 
@@ -481,27 +651,46 @@ def render_link(link: dict) -> str:
     label = clean_label(link.get("label"))
     host = host_label(url)
     if kind == "youtube":
-        kicker = '<span class="play" aria-hidden="true"></span> YouTube'
         title = label or "Watch on YouTube"
+        action = "▶ Watch on YouTube"
         css = "link-youtube"
+        image = youtube_thumb(url)
     elif kind == "x":
-        kicker = '<span class="xmark" aria-hidden="true">X</span> On X'
-        title = label or "View on X"
+        title = label or "Open post"
+        action = "𝕏 Open post"
         css = "link-x"
+        image = None
     else:
-        kicker = esc(host)
-        title = label if label and label.lower() != host.lower() else "Read more"
+        title = label if label and label.lower() != host.lower() else "Read the article"
+        action = "↗ Read article"
         css = "link-web"
+        image = PREVIEW_IMAGES.get(url)
+        if image and not safe_url(image):
+            image = None
+    if kind == "youtube" and image:
+        LINK_STATS["youtube"] += 1
+    elif kind == "x":
+        LINK_STATS["x"] += 1
+    elif image:
+        LINK_STATS["og"] += 1
+    else:
+        LINK_STATS["plain"] += 1
+    shot = ""
+    if image:
+        shot = (
+            f'<span class="shot"><img src="{esc(image)}" alt="{esc("Preview image from " + host)}" '
+            f'loading="lazy" referrerpolicy="no-referrer" width="480" height="270">'
+            f'<span class="shot-cap">Preview image from {esc(host)}</span></span>'
+        )
+    flag = '<span class="x-flag" aria-hidden="true">𝕏</span>' if kind == "x" and not image else ""
     preview = collapse(link.get("preview_text") if isinstance(link.get("preview_text"), str) else "")
     preview_html = f'<span class="preview">{esc(preview)}</span>' if preview else ""
-    pic = ""
-    if link.get("has_preview_image"):
-        pic = '<span class="pic-note">The original post includes a picture.</span>'
+    generic = {"Read the article", "Watch on YouTube", "Open post"}
+    title_html = "" if title in generic else f'<span class="link-title">{esc(title)}</span>'
     return (
         f'<a class="linkcard {css}" href="{esc(url)}" target="_blank" rel="noopener noreferrer">'
-        f'<span class="link-kicker">{kicker}</span>'
-        f'<span class="link-title">{esc(title)}</span>'
-        f"{preview_html}{pic}</a>"
+        f"{shot}{flag}{title_html}{preview_html}"
+        f'<span class="link-go">{esc(action)} <span class="domain">{esc(host)}</span></span></a>'
     )
 
 
@@ -542,11 +731,25 @@ def render_sections(edition: dict) -> str:
         items = "".join(render_item(item) for item in section.get("items") or [] if isinstance(item, dict))
         if not items:
             continue
-        kicker = f'<p class="kicker">{esc(meta["name"])}</p>' if heading != meta["name"] else ""
+        kicker = f'<p class="kicker">{esc(meta["name"])}</p>'
+        suits = ""
+        mark = f'<span class="mark {esc(meta["mark_class"])}" aria-hidden="true">{esc(meta["mark"])}</span>'
+        if meta["css"] == "deltarune":
+            suits = '<p class="suits" aria-hidden="true"><span>♠</span><span>♥</span><span>♣</span><span>♦</span></p>'
+        elif meta["css"] == "persona":
+            day = edition.get("date") or ""
+            if re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
+                parsed = date.fromisoformat(day)
+                mark = (
+                    f'<span class="mark mark-date" aria-hidden="true">'
+                    f"<b>{esc(MONTHS[parsed.month][:3].upper())}</b><strong>{parsed.day:02d}</strong></span>"
+                )
+        elif meta["css"] == "ace":
+            kicker = '<p class="kicker">⚖️ Ace Attorney</p>'
         parts.append(
             f'<section class="franchise franchise-{esc(meta["css"])}" id="{esc(anchor)}">'
-            f'<header class="franchise-head"><span class="mark {esc(meta["mark_class"])}" aria-hidden="true">{esc(meta["mark"])}</span>'
-            f"<div>{kicker}<h2>{esc(heading)}</h2></div></header>"
+            f"<header class=\"franchise-head\">{mark}"
+            f"<div>{kicker}{suits}<h2>{esc(heading)}</h2></div></header>"
             f"{items}</section>"
         )
     return "".join(parts)
@@ -593,6 +796,8 @@ def render_letter(edition: dict, depth: int, *, permalink: str | None) -> str:
     if share or email_html:
         tools = f"<div>{share} {email_html}</div>"
     return f"""<article class="letter">
+  <span class="tape" aria-hidden="true"></span>
+  <span class="tape tape-right" aria-hidden="true"></span>
   <div class="letter-top">
     <div>
       <p class="eyebrow">KayBayDaily 🦤🦜🕊️</p>
@@ -636,7 +841,7 @@ def render_recent(editions: list[dict], depth: int) -> str:
         cards.append(
             f'<a class="recent-card" href="{esc(href(depth, "editions/" + edition["date"] + "/index.html"))}">'
             f'<time datetime="{esc(edition["date"])}">{esc(short_date(edition["date"]))}</time>'
-            f"<ul>{lines}</ul></a>"
+            f"<ul>{lines}</ul><span class=\"open-chip\">Open letter ↗</span></a>"
         )
     return f'<div class="recent-grid">{"".join(cards)}</div>'
 
@@ -691,7 +896,7 @@ def render_story(edition: dict, section: dict, item: dict, depth: int) -> str:
         f'<a class="story-link" href="{esc(url)}">'
         f'<div class="story-meta"><span aria-hidden="true">{esc(compact_mark(meta))}</span> '
         f'{esc(meta["name"])}</div>'
-        f"<h3>{esc(headline)}</h3>{blurb_html}</a></article>"
+        f"<h3>{esc(headline)}</h3>{blurb_html}<span class=\"open-chip\">Open letter ↗</span></a></article>"
     )
 
 
@@ -713,7 +918,11 @@ def render_home(editions: list[dict], counts: dict[str, int]) -> str:
     last = date.fromisoformat(latest["date"])
     span = f"{MONTHS[first.month][:3]} {first.day} – {MONTHS[last.month][:3]} {last.day}, {last.year}"
     body = f"""<div class="wrap">
-  <p class="hello"><strong>{len(editions)} letters</strong> live in this nest, {esc(span)}. The newest one is open on the desk. Spoilers stay outside.</p>
+  <div class="zine-top">
+    <p class="dialogue"><span class="star" aria-hidden="true">*</span> <span id="mood-line">KayBayZ is filled with news.</span><span class="caret" aria-hidden="true"></span></p>
+    <p class="mood-tag">Today's mood: <span id="mood-name">letter day</span></p>
+  </div>
+  <p class="hello"><strong>{len(editions)} letters</strong> in the zine, {esc(span)}. The newest one is taped open. Spoilers stay outside.</p>
   {render_letter(latest, 0, permalink=href(0, "editions/" + latest["date"] + "/index.html"))}
   <h2 class="section-title">Four corners of the nest</h2>
   {render_portals(counts, 0)}
@@ -937,7 +1146,7 @@ def render_franchise(name: str, editions: list[dict]) -> str:
         )
     noun = "story" if count == 1 else "stories"
     body = f"""<div class="wrap">
-  <header class="franchise-hero franchise-{esc(meta["css"])}">
+  <header class="franchise-hero hero-{esc(meta["css"])} franchise-{esc(meta["css"])}">
     <p class="kicker">{esc(meta["mark"])} {esc(name)}</p>
     <h1>{esc(name)}</h1>
     <p>{esc(meta["blurb"])}</p>
@@ -965,32 +1174,36 @@ def render_404() -> str:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>That letter flew off · KayBayZ</title>
-<meta name="theme-color" content="#fff4ea">
+<meta name="theme-color" content="#120814">
 <link rel="icon" href="{base}favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&amp;family=Nunito:wght@700;800&amp;display=swap" rel="stylesheet">
+<link href="{FONT_HREF}" rel="stylesheet">
 <link rel="stylesheet" href="{base}css/site.css">
 </head>
 <body>
+<div class="scan" aria-hidden="true"></div>
 <header class="site-header">
   <div class="wrap">
     <div class="header-row">
       <a class="brand-link" href="{base}">
         <span class="flock" aria-hidden="true"><span class="orb">🦤</span><span class="orb orb-b">🦜</span><span class="orb orb-c">🕊️</span></span>
-        <span class="brand-text"><span class="brand-name">KayBayZ</span><span class="brand-sub">the KayBayDaily nest</span></span>
+        <span class="brand-text"><span class="brand-name">KayBayZ</span><span class="brand-sub">fan zine · spoiler-free</span></span>
       </a>
       <p class="spoiler-note">Spoiler-free zone — news, merch, events, and release dates only.</p>
     </div>
   </div>
 </header>
 <main id="content"><div class="wrap">
-  <p class="hello"><strong>That page is not in the nest.</strong> The letter may have the wrong date, or the birds got distracted.</p>
+  <p class="dialogue"><span class="star" aria-hidden="true">*</span> That page is not in the zine.</p>
+  <p class="hello">The letter may have the wrong date, or the birds got distracted.</p>
   <p><a class="more-link" href="{base}">Back to the newest letter</a></p>
   <p><a href="{base}archive/">Browse the archive</a></p>
 </div></main>
 <footer class="site-footer"><div class="wrap">
   <p class="legal">Unofficial fan news. Not affiliated with Toby Fox, Capcom, or Atlus. All trademarks belong to their owners.</p>
+  <p>Preview images belong to their owners and are shown linked to the original source.</p>
+  <p><a href="{ISSUES}">Open an issue on the GitHub repo</a>.</p>
 </div></footer>
 </body>
 </html>
@@ -1052,6 +1265,9 @@ def self_test() -> None:
     assert safe_url("https://x.com/a") == "https://x.com/a"
     assert link_kind("https://youtu.be/abc") == "youtube"
     assert link_kind("https://x.com/Undertale") == "x"
+    assert youtube_id("https://youtu.be/IiK7fCz6mu4") == "IiK7fCz6mu4"
+    assert youtube_id("https://www.youtube.com/watch?v=M269YjGSuNc") == "M269YjGSuNc"
+    assert youtube_thumb("https://youtu.be/IiK7fCz6mu4") == "https://i.ytimg.com/vi/IiK7fCz6mu4/hqdefault.jpg"
     cleaned = clean_intro(
         "ACE ATTORNEY PERSONA DELTARUNE UNDERTALE FOOTER Happy Saturday! The café is open."
     )
@@ -1100,15 +1316,20 @@ def verify(editions: list[dict]) -> None:
             continue
         text = path.read_text(encoding="utf-8", errors="replace")
         lowered = text.lower()
-        if "<img" in lowered:
-            errors.append(f"generated page has an img tag: {path}")
+        for tag in re.findall(r"<img\b[^>]*>", text, flags=re.IGNORECASE):
+            if 'loading="lazy"' not in tag or 'referrerpolicy="no-referrer"' not in tag or "alt=" not in tag:
+                errors.append(f"img missing lazy/referrer/alt in {path}")
+            if not re.search(r"""\ssrc=["']https?://""", tag):
+                errors.append(f"preview image is not a remote http(s) URL in {path}")
         if "javascript:" in lowered:
             errors.append(f"javascript url in {path}")
         for marker in private_markers:
             if marker in lowered:
                 errors.append(f"{path} contains {marker}")
-        if "<script" in lowered and "archive.js" not in text:
-            errors.append(f"unexpected script in {path}")
+        for tag in re.findall(r"<script\b[^>]*>", text, flags=re.IGNORECASE):
+            if "site.js" in tag or "archive.js" in tag:
+                continue
+            errors.append(f"unexpected script in {path}: {tag}")
     if not (OUT / "css" / "site.css").exists() or not (OUT / "js" / "archive.js").exists():
         errors.append("assets were not copied")
     if not (OUT / "favicon.svg").exists() or not (OUT / ".nojekyll").exists():
@@ -1121,6 +1342,7 @@ def verify(editions: list[dict]) -> None:
 def build() -> None:
     self_test()
     editions = load_editions()
+    refresh_previews(editions)
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
@@ -1146,11 +1368,22 @@ def build() -> None:
     write_sitemap(editions)
     shutil.copytree(ASSET_DIR / "css", OUT / "css")
     shutil.copytree(ASSET_DIR / "js", OUT / "js")
+    if not (OUT / "js" / "site.js").exists():
+        sys.exit("site.js was not copied")
     shutil.copy(ASSET_DIR / "favicon.svg", OUT / "favicon.svg")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     verify(editions)
     stories = sum(story_count(editions).values())
+    images = LINK_STATS["youtube"] + LINK_STATS["og"]
+    fallbacks = LINK_STATS["x"] + LINK_STATS["plain"]
     print(f"Built {len(editions)} editions, {stories} stories → {OUT}")
+    print(
+        "Link cards: "
+        f"{images} with preview images "
+        f"({LINK_STATS['youtube']} YouTube, {LINK_STATS['og']} og:image), "
+        f"{fallbacks} without "
+        f"({LINK_STATS['x']} X text cards, {LINK_STATS['plain']} other)"
+    )
 
 
 if __name__ == "__main__":
